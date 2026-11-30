@@ -31,7 +31,7 @@
           "songs": [],
           "date_text": "2026年12月10日(木)より、CHUNITHMがバージョンアップいたします。",
           "evidence": "2026年12月10日(木)より、CHUNITHMがバージョンアップいたします。\nその名も\n『CHUNITHM Mate PLUS\n(チュウニズム メイト プラス)』！！",
-          "confidence": 1.0,
+          "confidence": 1,
           "calendar_start": "2026-12-10",
           "calendar_end": null
         },
@@ -2331,7 +2331,7 @@
           "songs": [],
           "date_text": "※「+1トラックチケット」の使用期限は、2026年12月12日(土) 3:59までとなります。",
           "evidence": "※「+1トラックチケット」の使用期限は、2026年12月12日(土) 3:59までとなります。期限までに受け取り・使用できなかったチケットは破棄されますので、あらかじめご了承ください。",
-          "confidence": 1.0,
+          "confidence": 1,
           "calendar_start": "2026-12-11",
           "calendar_end": null
         },
@@ -5658,29 +5658,6 @@
       "notes": [
         "新規販売停止、印刷終了、既存パスの効果終了、代替機能追加、初期不良カードの交換申込期限、送付期限は、それぞれ本文で直接告知された異なるサービス変更・期限として分割しました。",
         "新規販売停止と印刷終了はカードメイカーを直接対象とするためservice=card_maker、代替機能追加と既存パスの効果終了はmaimaiゲーム内の機能・効果としてservice=maimaiとしました。"
-      ],
-      "review_reasons": [],
-      "error": null,
-      "validation_errors": [],
-      "attempts": 1,
-      "prompt_version": "40",
-      "status": "extracted",
-      "provider": "openai",
-      "model": "gpt-5.6-luna"
-    },
-    {
-      "source": {
-        "game": "ongeki",
-        "url": "https://info-ongeki.sega.jp/12674/",
-        "date": "2026-08-31",
-        "title": "9/3(木)ジュエルイベント「ゴシックは魔法乙女【第3弾】」開催！"
-      },
-      "content_hash": "17407250de2b2bf17d0f6291c55730963c89e2a7dadca5374ceb8fe174468e23",
-      "entries": [],
-      "cancellations": [],
-      "notes": [
-        "記事公開日が2026-08-31で、本文の日付の曜日とも整合するため、年が省略された9/3・10/28を2026年として補完しました。",
-        "新曲は「イベントに合わせて」と明記されているため、ジュエルイベントと同じ開始日を設定しました。イベント終了日は恒久的な楽曲追加には流用していません。"
       ],
       "review_reasons": [],
       "error": null,
