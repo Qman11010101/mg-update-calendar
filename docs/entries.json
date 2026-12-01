@@ -4606,29 +4606,6 @@
     },
     {
       "source": {
-        "game": "ongeki",
-        "url": "https://info-ongeki.sega.jp/12590/",
-        "date": "2026-09-01",
-        "title": "9/3(木)シルバージュエルイベント「魔法少女ノ魔女裁判」開催！"
-      },
-      "content_hash": "b6d22035bc38a3dc902512db25857e7a737b005a6c219cfc3044f749d7c93588",
-      "entries": [],
-      "cancellations": [],
-      "notes": [
-        "年のない9/3、10/28は、記事公開日2026-09-01および本文・画像URLの2026年表記から2026年として補完した。",
-        "楽曲追加は「イベントに合わせて」と明記され、イベントの開始日から開始日を判断した。恒久的な追加として終了日は設定していない。"
-      ],
-      "review_reasons": [],
-      "error": null,
-      "validation_errors": [],
-      "attempts": 1,
-      "prompt_version": "40",
-      "status": "extracted",
-      "provider": "openai",
-      "model": "gpt-5.6-luna"
-    },
-    {
-      "source": {
         "game": "maimai",
         "url": "https://maimai.sega.jp/kop8th/",
         "date": "2026-10-09",
@@ -4882,28 +4859,6 @@
     {
       "source": {
         "game": "chunithm",
-        "url": "https://info-chunithm.sega.jp/12527/",
-        "date": "2026-09-01",
-        "title": "9/3(木)『ストリートファイター 6』リバイバルイベント開催！"
-      },
-      "content_hash": "ef1306e995465a94f1083a5c771ac515aa99d065f49a1eb5f6fe9935f7c1d3fc",
-      "entries": [],
-      "cancellations": [],
-      "notes": [
-        "コラボイベントと同一内容・期間の新マップ追加はイベントに統合しました。チュウニズムクエストは独立した告知として分離しました。"
-      ],
-      "review_reasons": [],
-      "error": null,
-      "validation_errors": [],
-      "attempts": 1,
-      "prompt_version": "40",
-      "status": "extracted",
-      "provider": "openai",
-      "model": "gpt-5.6-luna"
-    },
-    {
-      "source": {
-        "game": "chunithm",
         "url": "https://info-chunithm.sega.jp/12997/",
         "date": "2026-09-01",
         "title": "9/3(木)「VARIETY」に新曲追加！"
@@ -5016,26 +4971,6 @@
       },
       "content_hash": "0ac9c421fc260a9c9e5b8fba4c6fedd607ebe8dfeca7bde192035fea776bef27",
       "entries": [
-        {
-          "title": "カードメイカーCHUNITHM各種ガチャ提供終了",
-          "type": "service_change",
-          "subject": null,
-          "label": "カードメイカーCHUNITHM各種ガチャ提供終了",
-          "official_name": null,
-          "service": "card_maker",
-          "start_is_deadline": true,
-          "start": "2026-09-02",
-          "start_time": "01:59",
-          "end": null,
-          "end_time": null,
-          "open_ended": false,
-          "songs": [],
-          "date_text": "2026年9月2日（水）1:59\nをもちまして提供を終了することを決定いたしました。",
-          "evidence": "『カードメイカー』でご利用いただける『CHUNITHM』の各種ガチャ機能につきまして、\n2026年9月2日（水）1:59\nをもちまして提供を終了することを決定いたしました。",
-          "confidence": 0.99,
-          "calendar_start": "2026-09-01",
-          "calendar_end": null
-        },
         {
           "title": "初期不良カード交換申込期限",
           "type": "service_change",
@@ -5533,46 +5468,6 @@
       },
       "content_hash": "241aee2bbf27d298cf1f599bb1d60a620e8031163588f6d0329834a7a6ac2b90",
       "entries": [
-        {
-          "title": "でらっくすパス新規販売停止",
-          "type": "service_change",
-          "subject": null,
-          "label": "でらっくすパス新規販売停止",
-          "official_name": null,
-          "service": "card_maker",
-          "start_is_deadline": true,
-          "start": "2026-09-02",
-          "start_time": "01:59",
-          "end": null,
-          "end_time": null,
-          "open_ended": false,
-          "songs": [],
-          "date_text": "【2026年9月2日(水) 01:59】をもちまして、新規販売を停止",
-          "evidence": "『maimai でらっくす』と『カードメイカー』の連動機能として提供しております「でらっくすパス」につきまして、【2026年9月2日(水) 01:59】をもちまして、新規販売を停止させていただきます。",
-          "confidence": 0.99,
-          "calendar_start": "2026-09-01",
-          "calendar_end": null
-        },
-        {
-          "title": "でらっくすパス印刷終了",
-          "type": "service_change",
-          "subject": null,
-          "label": "でらっくすパス印刷終了",
-          "official_name": null,
-          "service": "card_maker",
-          "start_is_deadline": true,
-          "start": "2026-09-02",
-          "start_time": "01:59",
-          "end": null,
-          "end_time": null,
-          "open_ended": false,
-          "songs": [],
-          "date_text": "『カードメイカー』を用いて\n「でらっくすパス」を印刷できるのは【2026年9月2日(水) 01:59】まで",
-          "evidence": "つきましては、『カードメイカー』を用いて\n「でらっくすパス」を印刷できるのは【2026年9月2日(水) 01:59】まで\nとなります。",
-          "confidence": 0.99,
-          "calendar_start": "2026-09-01",
-          "calendar_end": null
-        },
         {
           "title": "でらっくすパス効果終了",
           "type": "service_change",
