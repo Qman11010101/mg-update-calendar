@@ -4,8 +4,55 @@
   "provider": "openai",
   "model": "gpt-5.6-luna",
   "mode": "extraction",
-  "updated_at": "2026-11-27T12:03:21+00:00",
+  "updated_at": "2026-12-02T11:22:41+00:00",
   "articles": [
+    {
+      "source": {
+        "game": "chunithm",
+        "url": "https://info-chunithm.sega.jp/13663/",
+        "date": "2026-12-02",
+        "title": "設置店舗情報のメンテナンスについて"
+      },
+      "content_hash": "061c4b6a1c3982b3018fe34a4aaa8b0ebd26933d9696a1767b8667148819b2f6",
+      "entries": [
+        {
+          "title": "設置店舗情報（SHOP SEARCH）利用停止",
+          "type": "service_change",
+          "subject": null,
+          "label": "設置店舗情報（SHOP SEARCH）利用停止",
+          "official_name": null,
+          "service": "chunithm",
+          "start_is_deadline": false,
+          "start": null,
+          "start_time": null,
+          "end": null,
+          "end_time": null,
+          "open_ended": false,
+          "songs": [],
+          "date_text": "",
+          "evidence": "現在、ALL.Netのメンテナンスに伴い、設置店舗情報（SHOP SEARCH）をご利用いただけません。\n復旧時期は未定となっております。",
+          "confidence": 0.97,
+          "calendar_start": null,
+          "calendar_end": null
+        }
+      ],
+      "cancellations": [],
+      "notes": [
+        "ALL.Netのメンテナンスに伴う設置店舗情報（SHOP SEARCH）の利用停止として、サービス変更に分類しました。"
+      ],
+      "review_reasons": [
+        "利用停止の開始日時および復旧日時は本文から特定できません。",
+        "エントリ1: date_textの原文根拠を確認できません。",
+        "エントリ1: 開始日が不明です。"
+      ],
+      "error": null,
+      "validation_errors": [],
+      "attempts": 1,
+      "prompt_version": "41",
+      "status": "needs_review",
+      "provider": "openai",
+      "model": "gpt-5.6-luna"
+    },
     {
       "source": {
         "game": "chunithm",
@@ -1897,6 +1944,51 @@
     {
       "source": {
         "game": "maimai",
+        "url": "https://info-maimai.sega.jp/10356/",
+        "date": "2026-12-02",
+        "title": "設置店舗情報のメンテナンスについて"
+      },
+      "content_hash": "f41d2c1b29121a5b16c680e72057b3e19e95f08451bf207bb58803b1affd0cdf",
+      "entries": [
+        {
+          "title": "「設置店舗情報（あそべるお店情報）」設置店舗情報メンテナンス",
+          "type": "maintenance",
+          "subject": "設置店舗情報（あそべるお店情報）",
+          "label": "設置店舗情報メンテナンス",
+          "official_name": null,
+          "service": "maimai",
+          "start_is_deadline": false,
+          "start": null,
+          "start_time": null,
+          "end": null,
+          "end_time": null,
+          "open_ended": false,
+          "songs": [],
+          "date_text": "",
+          "evidence": "現在、ALL.Netのメンテナンスに伴い、設置店舗情報（あそべるお店情報）をご利用いただけません。\n復旧時期は未定となっております。",
+          "confidence": 0.98,
+          "calendar_start": null,
+          "calendar_end": null
+        }
+      ],
+      "cancellations": [],
+      "notes": [],
+      "review_reasons": [
+        "メンテナンスの開始日時および復旧日時は本文から特定できません。",
+        "エントリ1: date_textの原文根拠を確認できません。",
+        "エントリ1: 開始日が不明です。"
+      ],
+      "error": null,
+      "validation_errors": [],
+      "attempts": 1,
+      "prompt_version": "41",
+      "status": "needs_review",
+      "provider": "openai",
+      "model": "gpt-5.6-luna"
+    },
+    {
+      "source": {
+        "game": "maimai",
         "url": "https://info-maimai.sega.jp/9651/",
         "date": "2026-11-26",
         "title": "11/27(金)「メトロポリスちほー11」オープン！"
@@ -3321,6 +3413,53 @@
       "validation_errors": [],
       "attempts": 1,
       "prompt_version": "40",
+      "status": "needs_review",
+      "provider": "openai",
+      "model": "gpt-5.6-luna"
+    },
+    {
+      "source": {
+        "game": "ongeki",
+        "url": "https://info-ongeki.sega.jp/13903/",
+        "date": "2026-12-02",
+        "title": "設置店舗情報のメンテナンスについて"
+      },
+      "content_hash": "12ac582093756172e5592b45cf1b42c8cad504bf57ca831ebfa5802522a2e34d",
+      "entries": [
+        {
+          "title": "設置店舗情報利用停止",
+          "type": "service_change",
+          "subject": null,
+          "label": "設置店舗情報利用停止",
+          "official_name": null,
+          "service": "ongeki",
+          "start_is_deadline": false,
+          "start": null,
+          "start_time": null,
+          "end": null,
+          "end_time": null,
+          "open_ended": false,
+          "songs": [],
+          "date_text": "",
+          "evidence": "現在、ALL.Netのメンテナンスに伴い、設置店舗情報（遊べるお店情報）をご利用いただけません。\n復旧時期は未定となっております。",
+          "confidence": 0.98,
+          "calendar_start": null,
+          "calendar_end": null
+        }
+      ],
+      "cancellations": [],
+      "notes": [
+        "ALL.Netのメンテナンスに伴う設置店舗情報の利用停止として、サービス変更に分類しました。"
+      ],
+      "review_reasons": [
+        "利用停止の開始日時および復旧日時は本文から特定できません。",
+        "エントリ1: date_textの原文根拠を確認できません。",
+        "エントリ1: 開始日が不明です。"
+      ],
+      "error": null,
+      "validation_errors": [],
+      "attempts": 1,
+      "prompt_version": "41",
       "status": "needs_review",
       "provider": "openai",
       "model": "gpt-5.6-luna"
