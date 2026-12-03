@@ -1966,7 +1966,7 @@
           "songs": [],
           "date_text": "「デコミクちほー」オープン！\n(2026/12/4～2027/2/18)",
           "evidence": "2026年12月4日(金)より、\n「デコミクちほー」\nがオープンします！！",
-          "confidence": 1.0,
+          "confidence": 1,
           "calendar_start": "2026-12-04",
           "calendar_end": "2027-02-18"
         },
@@ -1995,7 +1995,7 @@
           ],
           "date_text": "2026年12月4日(金)より、",
           "evidence": "イベント開催にあわせて「チェリーポップ」「モニタリング (Best Friend Remix)」が追加されるほか、",
-          "confidence": 1.0,
+          "confidence": 1,
           "calendar_start": "2026-12-04",
           "calendar_end": null
         },
@@ -2024,7 +2024,7 @@
           ],
           "date_text": "2026年12月4日(金)より、",
           "evidence": "さらに、「niconico＆ボーカロイド™」に新曲「三不粘をエロい目で見るな」「終わってる料理番組」が追加されます！",
-          "confidence": 1.0,
+          "confidence": 1,
           "calendar_start": "2026-12-04",
           "calendar_end": null
         },
@@ -2053,7 +2053,7 @@
           ],
           "date_text": "12月3日(木)にて楽曲連動を終了させていただきます。",
           "evidence": "『CHUNITHM』『オンゲキ』楽曲連動イベントの対象となっている以下の楽曲につきまして、\n12月3日(木)にて楽曲連動を終了させていただきます。",
-          "confidence": 1.0,
+          "confidence": 1,
           "calendar_start": "2026-12-03",
           "calendar_end": null
         },
@@ -2082,7 +2082,7 @@
           ],
           "date_text": "12月4日(金)のアップデートにて、どなたでもプレイできるようになります。",
           "evidence": "なお、対象楽曲は12月4日(金)のアップデートにて、どなたでもプレイできるようになります。",
-          "confidence": 1.0,
+          "confidence": 1,
           "calendar_start": "2026-12-04",
           "calendar_end": null
         }
@@ -3101,82 +3101,7 @@
         "title": "9/25(金)「Muse Dashちほー2」オープン！"
       },
       "content_hash": "97cf6b747e3db8d52bd43fb3d7a3dfd601d9b96bf6db31f59fb6733c9a4df7c6",
-      "entries": [
-        {
-          "title": "Muse Dashちほー2",
-          "type": "area_add",
-          "subject": "Muse Dashちほー2",
-          "label": "ちほー追加",
-          "official_name": null,
-          "service": "maimai",
-          "start_is_deadline": false,
-          "start": "2026-09-25",
-          "start_time": null,
-          "end": "2026-12-03",
-          "end_time": null,
-          "open_ended": false,
-          "songs": [],
-          "date_text": "2026年9月25日(金)より、\n「Muse Dashちほー2」\nがオープンします！！",
-          "evidence": "「Muse Dashちほー2」オープン！ (9/25～12/3)",
-          "confidence": 0.99,
-          "calendar_start": "2026-09-25",
-          "calendar_end": "2026-12-03"
-        },
-        {
-          "title": "「Muse Dashちほー2」楽曲追加",
-          "type": "song_add",
-          "subject": "Muse Dashちほー2",
-          "label": "楽曲追加",
-          "official_name": null,
-          "service": "maimai",
-          "start_is_deadline": false,
-          "start": "2026-09-25",
-          "start_time": "10:00",
-          "end": null,
-          "end_time": null,
-          "open_ended": false,
-          "songs": [
-            {
-              "title": "天靈靈地靈靈",
-              "artist": "iKz feat.小可學妹"
-            },
-            {
-              "title": "The Happycore Idol",
-              "artist": "3R2"
-            }
-          ],
-          "date_text": "2026年9月25日(金)より、",
-          "evidence": "イベント開催にあわせて  \n「ゲーム＆バラエティ」に新曲「天靈靈地靈靈」「The Happycore Idol」が追加されます！",
-          "confidence": 0.99,
-          "calendar_start": "2026-09-25",
-          "calendar_end": null
-        },
-        {
-          "title": "「Muse Dashちほー2」楽曲追加",
-          "type": "song_add",
-          "subject": "Muse Dashちほー2",
-          "label": "楽曲追加",
-          "official_name": null,
-          "service": "maimai",
-          "start_is_deadline": false,
-          "start": "2026-09-25",
-          "start_time": "10:00",
-          "end": null,
-          "end_time": null,
-          "open_ended": false,
-          "songs": [
-            {
-              "title": "XODUS",
-              "artist": "DJ Myosuke & Gram"
-            }
-          ],
-          "date_text": "2026年9月25日(金)より、",
-          "evidence": "さらに、ちほーを進めることで楽曲「XODUS」がプレイできるほか、  \n「ブロウ（道士）」などのキャラクターたちが「つあーメンバー」としてゲットできます！",
-          "confidence": 0.99,
-          "calendar_start": "2026-09-25",
-          "calendar_end": null
-        }
-      ],
+      "entries": [],
       "cancellations": [],
       "notes": [
         "「Muse Dashちほー2」の開始日は本文の2026年9月25日(金)よりを使用し、期間の終了日は本文の(9/25～12/3)から補完した。",
@@ -4770,64 +4695,6 @@
     },
     {
       "source": {
-        "game": "ongeki",
-        "url": "https://info-ongeki.sega.jp/12628/",
-        "date": "2026-09-01",
-        "title": "9/3(木)楽曲追加＆「9月度マンスリーミッション」開催！"
-      },
-      "content_hash": "dc7cbf9c1e4c31afd49c2aa085a93a2f947d43bfe987ac96d499cd0bae7e70b6",
-      "entries": [
-        {
-          "title": "楽曲追加",
-          "type": "song_add",
-          "subject": null,
-          "label": "楽曲追加",
-          "official_name": null,
-          "service": "ongeki",
-          "start_is_deadline": false,
-          "start": "2026-09-03",
-          "start_time": null,
-          "end": null,
-          "end_time": null,
-          "open_ended": false,
-          "songs": [
-            {
-              "title": "モエチャッカファイア",
-              "artist": "弌誠"
-            },
-            {
-              "title": "LaVI-Bavellabion",
-              "artist": "三木谷奈々"
-            },
-            {
-              "title": "飛翔、戦いの空へ (Ryu☆Remix ft.佐伯伊織)",
-              "artist": "松本大輔"
-            }
-          ],
-          "date_text": "9/3(木)に楽曲\n「モエチャッカファイア」\n「LaVI-Bavellabion」\n「飛翔、戦いの空へ (Ryu☆Remix ft.佐伯伊織)」\nが追加されます！",
-          "evidence": "9/3(木)に楽曲\n「モエチャッカファイア」\n「LaVI-Bavellabion」\n「飛翔、戦いの空へ (Ryu☆Remix ft.佐伯伊織)」\nが追加されます！",
-          "confidence": 0.99,
-          "calendar_start": "2026-09-03",
-          "calendar_end": null
-        }
-      ],
-      "cancellations": [],
-      "notes": [
-        "年が省略された日付は、記事公開日が2026-09-01であり、記載された曜日（9/3(木)、9/30(水)）とも整合するため2026年として補完しました。",
-        "楽曲は特定のイベント・チャプター等への所属が本文から示されておらず、マイリストに追加される告知のため、song_addのsubjectはnullとしました。",
-        "楽曲ごとのアーティスト名は、曲名の後に示された原文のアーティスト名を設定しました。"
-      ],
-      "review_reasons": [],
-      "error": null,
-      "validation_errors": [],
-      "attempts": 1,
-      "prompt_version": "40",
-      "status": "extracted",
-      "provider": "openai",
-      "model": "gpt-5.6-luna"
-    },
-    {
-      "source": {
         "game": "maimai",
         "url": "https://maimai.sega.jp/kop8th/",
         "date": "2026-10-09",
@@ -5068,112 +4935,6 @@
       "cancellations": [],
       "notes": [
         "全国対戦を使用したランキング形式の告知ですが、対象ゲームで許可されている分類にランキングがないため、eventとして抽出しました。"
-      ],
-      "review_reasons": [],
-      "error": null,
-      "validation_errors": [],
-      "attempts": 1,
-      "prompt_version": "40",
-      "status": "extracted",
-      "provider": "openai",
-      "model": "gpt-5.6-luna"
-    },
-    {
-      "source": {
-        "game": "chunithm",
-        "url": "https://info-chunithm.sega.jp/12997/",
-        "date": "2026-09-01",
-        "title": "9/3(木)「VARIETY」に新曲追加！"
-      },
-      "content_hash": "2b958ac03b1a5874ef2b2675599da0fb7102499792fab3784ca0dbaf0c6b0b41",
-      "entries": [
-        {
-          "title": "楽曲追加",
-          "type": "song_add",
-          "subject": null,
-          "label": "楽曲追加",
-          "official_name": null,
-          "service": "chunithm",
-          "start_is_deadline": false,
-          "start": "2026-09-03",
-          "start_time": null,
-          "end": null,
-          "end_time": null,
-          "open_ended": false,
-          "songs": [
-            {
-              "title": "JACKY [Remix]",
-              "artist": null
-            }
-          ],
-          "date_text": "2026年9月3日(木)より、",
-          "evidence": "2026年9月3日(木)より、\n「VARIETY」に新曲\n「JACKY [Remix]」\nが追加！",
-          "confidence": 0.99,
-          "calendar_start": "2026-09-03",
-          "calendar_end": null
-        }
-      ],
-      "cancellations": [],
-      "notes": [
-        "「VARIETY」は楽曲ジャンル名のため、所属先のsubjectは設定していません。"
-      ],
-      "review_reasons": [],
-      "error": null,
-      "validation_errors": [],
-      "attempts": 1,
-      "prompt_version": "40",
-      "status": "extracted",
-      "provider": "openai",
-      "model": "gpt-5.6-luna"
-    },
-    {
-      "source": {
-        "game": "chunithm",
-        "url": "https://info-chunithm.sega.jp/12670/",
-        "date": "2026-08-31",
-        "title": "9/3(木)「GUILTY GEAR -STRIVE-」コラボイベント開催！"
-      },
-      "content_hash": "f63ea27b683eeea42a84b3b8c6f6018cef33858f37e805f86674c5cafb241803",
-      "entries": [
-        {
-          "title": "楽曲一般開放",
-          "type": "song_unlock",
-          "subject": null,
-          "label": "楽曲一般開放",
-          "official_name": null,
-          "service": "chunithm",
-          "start_is_deadline": false,
-          "start": "2026-09-03",
-          "start_time": null,
-          "end": null,
-          "end_time": null,
-          "open_ended": false,
-          "songs": [
-            {
-              "title": "ナラク・オン・エア",
-              "artist": "吉田夜世 feat.棗いつき"
-            },
-            {
-              "title": "システム",
-              "artist": "大漠波新 feat.ウォルピスカーター"
-            },
-            {
-              "title": "恋伯色",
-              "artist": "瀬名水紀 feat.六宮"
-            }
-          ],
-          "date_text": "同日、2026年9月3日(木)より、",
-          "evidence": "楽曲通常開放！\n同日、2026年9月3日(木)より、\n以下の楽曲を通常開放します！\n曲　名\nアーティスト名\nナラク・オン・エア\n吉田夜世 feat.棗いつき\nシステム\n大漠波新 feat.ウォルピスカーター\n恋伯色\n瀬名水紀 feat.六宮",
-          "confidence": 0.99,
-          "calendar_start": "2026-09-03",
-          "calendar_end": null
-        }
-      ],
-      "cancellations": [],
-      "notes": [
-        "イベントに伴う楽曲追加は、本文の「イベント開催にあわせて」という記述に基づき、コラボイベントと同じ開始日を設定した。終了日は恒久的な楽曲追加には流用していない。",
-        "コラボイベントと同一内容・期間の「GUILTY GEAR -STRIVE-」マップはイベントに統合した。",
-        "チュウニズムクエストはコラボイベントに伴う独立コンテンツとして別エントリにした。"
       ],
       "review_reasons": [],
       "error": null,
