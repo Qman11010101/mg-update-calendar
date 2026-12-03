@@ -4,7 +4,7 @@
   "provider": "openai",
   "model": "gpt-5.6-luna",
   "mode": "extraction",
-  "updated_at": "2026-12-02T11:22:41+00:00",
+  "updated_at": "2026-12-03T09:28:49+00:00",
   "articles": [
     {
       "source": {
@@ -1937,6 +1937,169 @@
       "validation_errors": [],
       "attempts": 1,
       "prompt_version": "40",
+      "status": "extracted",
+      "provider": "openai",
+      "model": "gpt-5.6-luna"
+    },
+    {
+      "source": {
+        "game": "maimai",
+        "url": "https://info-maimai.sega.jp/9689/",
+        "date": "2026-12-03",
+        "title": "12/4(金)「デコミクちほー」オープン！さらに「niconico＆ボーカロイド™」に新曲追加！！"
+      },
+      "content_hash": "3c192c591961ad199d6a6105f5de6055e079651e63ee69069fbef30cbc42e3a5",
+      "entries": [
+        {
+          "title": "デコミクちほー",
+          "type": "area_add",
+          "subject": "デコミクちほー",
+          "label": "ちほー追加",
+          "official_name": null,
+          "service": "maimai",
+          "start_is_deadline": false,
+          "start": "2026-12-04",
+          "start_time": null,
+          "end": "2027-02-18",
+          "end_time": null,
+          "open_ended": false,
+          "songs": [],
+          "date_text": "「デコミクちほー」オープン！\n(2026/12/4～2027/2/18)",
+          "evidence": "2026年12月4日(金)より、\n「デコミクちほー」\nがオープンします！！",
+          "confidence": 1.0,
+          "calendar_start": "2026-12-04",
+          "calendar_end": "2027-02-18"
+        },
+        {
+          "title": "「デコミクちほー」楽曲追加",
+          "type": "song_add",
+          "subject": "デコミクちほー",
+          "label": "楽曲追加",
+          "official_name": null,
+          "service": "maimai",
+          "start_is_deadline": false,
+          "start": "2026-12-04",
+          "start_time": "10:00",
+          "end": null,
+          "end_time": null,
+          "open_ended": false,
+          "songs": [
+            {
+              "title": "チェリーポップ",
+              "artist": "DECO*27"
+            },
+            {
+              "title": "モニタリング (Best Friend Remix)",
+              "artist": "DECO*27"
+            }
+          ],
+          "date_text": "2026年12月4日(金)より、",
+          "evidence": "イベント開催にあわせて「チェリーポップ」「モニタリング (Best Friend Remix)」が追加されるほか、",
+          "confidence": 1.0,
+          "calendar_start": "2026-12-04",
+          "calendar_end": null
+        },
+        {
+          "title": "楽曲追加",
+          "type": "song_add",
+          "subject": null,
+          "label": "楽曲追加",
+          "official_name": null,
+          "service": "maimai",
+          "start_is_deadline": false,
+          "start": "2026-12-04",
+          "start_time": "10:00",
+          "end": null,
+          "end_time": null,
+          "open_ended": false,
+          "songs": [
+            {
+              "title": "三不粘をエロい目で見るな",
+              "artist": "山本"
+            },
+            {
+              "title": "終わってる料理番組",
+              "artist": "かてらざわ"
+            }
+          ],
+          "date_text": "2026年12月4日(金)より、",
+          "evidence": "さらに、「niconico＆ボーカロイド™」に新曲「三不粘をエロい目で見るな」「終わってる料理番組」が追加されます！",
+          "confidence": 1.0,
+          "calendar_start": "2026-12-04",
+          "calendar_end": null
+        },
+        {
+          "title": "楽曲連動終了（2曲）",
+          "type": "service_change",
+          "subject": null,
+          "label": "楽曲連動終了",
+          "official_name": null,
+          "service": "maimai",
+          "start_is_deadline": true,
+          "start": "2026-12-03",
+          "start_time": null,
+          "end": null,
+          "end_time": null,
+          "open_ended": false,
+          "songs": [
+            {
+              "title": "IMPACT",
+              "artist": null
+            },
+            {
+              "title": "[HALO]",
+              "artist": null
+            }
+          ],
+          "date_text": "12月3日(木)にて楽曲連動を終了させていただきます。",
+          "evidence": "『CHUNITHM』『オンゲキ』楽曲連動イベントの対象となっている以下の楽曲につきまして、\n12月3日(木)にて楽曲連動を終了させていただきます。",
+          "confidence": 1.0,
+          "calendar_start": "2026-12-03",
+          "calendar_end": null
+        },
+        {
+          "title": "楽曲一般開放",
+          "type": "song_unlock",
+          "subject": null,
+          "label": "楽曲一般開放",
+          "official_name": null,
+          "service": "maimai",
+          "start_is_deadline": false,
+          "start": "2026-12-04",
+          "start_time": "10:00",
+          "end": null,
+          "end_time": null,
+          "open_ended": false,
+          "songs": [
+            {
+              "title": "IMPACT",
+              "artist": null
+            },
+            {
+              "title": "[HALO]",
+              "artist": null
+            }
+          ],
+          "date_text": "12月4日(金)のアップデートにて、どなたでもプレイできるようになります。",
+          "evidence": "なお、対象楽曲は12月4日(金)のアップデートにて、どなたでもプレイできるようになります。",
+          "confidence": 1.0,
+          "calendar_start": "2026-12-04",
+          "calendar_end": null
+        }
+      ],
+      "cancellations": [],
+      "notes": [
+        "年が省略された12月3日・4日は、記事タイトルおよび本文中の2026年12月4日と、記事公開日2026-12-03の文脈から2026年として補完しました。",
+        "楽曲やコレクションは「当日の午前10時頃」に追加されるため、該当する楽曲追加・一般開放のstart_timeを10:00としました。",
+        "「チェリーポップ」「モニタリング (Best Friend Remix)」は「デコミクちほー」にあわせた追加と明示されているため、ちほーを所属先に設定しました。",
+        "「三不粘をエロい目で見るな」「終わってる料理番組」は「niconico＆ボーカロイド™」への新曲追加ですが、本文上でイベント・ちほー等の進行報酬とは示されていないため、subjectはnullとしました。",
+        "楽曲連動の終了と、終了後の一般開放は別の告知として分割しました。"
+      ],
+      "review_reasons": [],
+      "error": null,
+      "validation_errors": [],
+      "attempts": 1,
+      "prompt_version": "41",
       "status": "extracted",
       "provider": "openai",
       "model": "gpt-5.6-luna"
