@@ -1966,7 +1966,7 @@
           "songs": [],
           "date_text": "2026年12月10日(木) 7:00～12月27日(日) 23:59の期間で\n「サークルフェスタ シーズン4」が開幕！",
           "evidence": "2026年12月10日(木) 7:00～12月27日(日) 23:59の期間で\n「サークルフェスタ シーズン4」が開幕！",
-          "confidence": 1.0,
+          "confidence": 1,
           "calendar_start": "2026-12-10",
           "calendar_end": "2026-12-27"
         },
@@ -5562,84 +5562,6 @@
         "『maimai でらっくす MAGiCAL』稼働に伴う新機能・画面変更・データ引き継ぎ内容は、個別の日付がないため独立エントリにしていません。",
         "新パートナー「カナデラ」は、対象ゲームで許可される独立種別に該当しないため、「魔法おうこくちほー」の告知に含めました。",
         "『maimai でらっくす MAGiCAL』稼働に伴う譜面修正は、追加・リニューアルとは異なるため譜面追加エントリには含めていません。"
-      ],
-      "review_reasons": [],
-      "error": null,
-      "validation_errors": [],
-      "attempts": 1,
-      "prompt_version": "40",
-      "status": "extracted",
-      "provider": "openai",
-      "model": "gpt-5.6-luna"
-    },
-    {
-      "source": {
-        "game": "maimai",
-        "url": "https://info-maimai.sega.jp/9369/",
-        "date": "2026-09-03",
-        "title": "9/4(金) 「POPS＆アニメ」「niconico＆ボーカロイド™」に新曲追加！"
-      },
-      "content_hash": "ed6b879fbcbf84ea6d2487b77f35cc95bbea483f3dbf86e701acef30e26e765f",
-      "entries": [
-        {
-          "title": "「POPS＆アニメ」楽曲追加",
-          "type": "song_add",
-          "subject": "POPS＆アニメ",
-          "label": "楽曲追加",
-          "official_name": null,
-          "service": "maimai",
-          "start_is_deadline": false,
-          "start": "2026-09-04",
-          "start_time": "10:00",
-          "end": null,
-          "end_time": null,
-          "open_ended": false,
-          "songs": [
-            {
-              "title": "相性×優勝ドロップス",
-              "artist": "Idios"
-            }
-          ],
-          "date_text": "2026年9月4日(金)より、",
-          "evidence": "2026年9月4日(金)より、\n「POPS＆アニメ」に新曲「相性×優勝ドロップス」が追加されるほか、",
-          "confidence": 1,
-          "calendar_start": "2026-09-04",
-          "calendar_end": null
-        },
-        {
-          "title": "「niconico＆ボーカロイド™」楽曲追加",
-          "type": "song_add",
-          "subject": "niconico＆ボーカロイド™",
-          "label": "楽曲追加",
-          "official_name": null,
-          "service": "maimai",
-          "start_is_deadline": false,
-          "start": "2026-09-04",
-          "start_time": "10:00",
-          "end": null,
-          "end_time": null,
-          "open_ended": false,
-          "songs": [
-            {
-              "title": "光線歌",
-              "artist": "Guiano"
-            },
-            {
-              "title": "電脳眠眠猫",
-              "artist": "桃寝ちのい"
-            }
-          ],
-          "date_text": "2026年9月4日(金)より、",
-          "evidence": "2026年9月4日(金)より、\n「POPS＆アニメ」に新曲「相性×優勝ドロップス」が追加されるほか、\n「niconico＆ボーカロイド™」に新曲「光線歌」「電脳眠眠猫」が追加されます！",
-          "confidence": 1,
-          "calendar_start": "2026-09-04",
-          "calendar_end": null
-        }
-      ],
-      "cancellations": [],
-      "notes": [
-        "楽曲追加時刻は「当日の午前10時頃」と記載されているため、2026年9月4日10:00として整理しました。",
-        "楽曲の所属ジャンルごとに、2件の楽曲追加エントリへ分割しました。"
       ],
       "review_reasons": [],
       "error": null,
