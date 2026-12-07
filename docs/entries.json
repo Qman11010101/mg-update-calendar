@@ -4,8 +4,55 @@
   "provider": "openai",
   "model": "gpt-5.6-luna",
   "mode": "extraction",
-  "updated_at": "2026-12-04T04:07:58+00:00",
+  "updated_at": "2026-12-07T13:07:03+00:00",
   "articles": [
+    {
+      "source": {
+        "game": "chunithm",
+        "url": "https://info-chunithm.sega.jp/13688/",
+        "date": "2026-12-07",
+        "title": "【重要】業務委託企業への不正アクセスによる個人情報流出に関するお詫びとお知らせ（第2報）"
+      },
+      "content_hash": "abd5704c43bf6b07e2611b368c40060ff38d7cda27d3b63f14b6734b1500bdd0",
+      "entries": [
+        {
+          "title": "個人情報流出に関するお詫びとお知らせ",
+          "type": "other",
+          "subject": null,
+          "label": "個人情報流出に関するお詫びとお知らせ",
+          "official_name": null,
+          "service": null,
+          "start_is_deadline": false,
+          "start": "2026-12-07",
+          "start_time": null,
+          "end": null,
+          "end_time": null,
+          "open_ended": false,
+          "songs": [],
+          "date_text": "これに伴い、本日（2026年12月7日）より、該当するお客様のメールアドレス宛に、お詫びとご報告の個別メールを順次お送りいたします。",
+          "evidence": "【重要】業務委託企業への不正アクセスによる個人情報流出に関するお詫びとお知らせ（第2報）",
+          "confidence": 0.96,
+          "calendar_start": "2026-12-07",
+          "calendar_end": null
+        }
+      ],
+      "cancellations": [],
+      "notes": [
+        "個別メールの送付開始に関する告知として、カレンダー登録可能な直接告知をotherに分類しました。"
+      ],
+      "review_reasons": [
+        "本文はセガおよびセガ フェイブの製品・サービス全般を対象としており、CHUNITHM固有の告知か判定できないため、serviceはnullとしました。",
+        "エントリ1: 対象サービスが不明です。日付補正は行いません。",
+        "エントリ1: 種類がotherです。"
+      ],
+      "error": null,
+      "validation_errors": [],
+      "attempts": 1,
+      "prompt_version": "41",
+      "status": "needs_review",
+      "provider": "openai",
+      "model": "gpt-5.6-luna"
+    },
     {
       "source": {
         "game": "chunithm",
@@ -1944,6 +1991,28 @@
     {
       "source": {
         "game": "maimai",
+        "url": "https://info-maimai.sega.jp/10376/",
+        "date": "2026-12-07",
+        "title": "【重要】業務委託企業への不正アクセスによる個人情報流出に関するお詫びとお知らせ（第2報）"
+      },
+      "content_hash": "37b6c35b741c08141af9eab66e71b042ba709a550e6e55a3f18c32f8bae66020",
+      "entries": [],
+      "cancellations": [],
+      "notes": [
+        "個人情報流出に関するお詫びとお知らせであり、maimaiのゲーム内イベント、楽曲追加、メンテナンス等のカレンダー登録対象となる告知はありません。"
+      ],
+      "review_reasons": [],
+      "error": null,
+      "validation_errors": [],
+      "attempts": 1,
+      "prompt_version": "41",
+      "status": "extracted",
+      "provider": "openai",
+      "model": "gpt-5.6-luna"
+    },
+    {
+      "source": {
+        "game": "maimai",
         "url": "https://info-maimai.sega.jp/10219/",
         "date": "2026-12-04",
         "title": "12/10(木)「サークルフェスタ シーズン4」開催！"
@@ -3621,6 +3690,28 @@
       "attempts": 1,
       "prompt_version": "40",
       "status": "needs_review",
+      "provider": "openai",
+      "model": "gpt-5.6-luna"
+    },
+    {
+      "source": {
+        "game": "ongeki",
+        "url": "https://info-ongeki.sega.jp/13910/",
+        "date": "2026-12-07",
+        "title": "【重要】業務委託企業への不正アクセスによる個人情報流出に関するお詫びとお知らせ（第2報）"
+      },
+      "content_hash": "ebc01205bb5d6047dbfb857f52721ea4f7fd67f58e30ca5330ac79eabbeaba6b",
+      "entries": [],
+      "cancellations": [],
+      "notes": [
+        "個人情報流出に関するお詫びとお知らせであり、オンゲキのイベント、楽曲追加、メンテナンス、サービス変更などカレンダー登録対象となる告知はありません。"
+      ],
+      "review_reasons": [],
+      "error": null,
+      "validation_errors": [],
+      "attempts": 1,
+      "prompt_version": "41",
+      "status": "extracted",
       "provider": "openai",
       "model": "gpt-5.6-luna"
     },
