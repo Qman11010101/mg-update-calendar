@@ -3740,7 +3740,7 @@
           "songs": [],
           "date_text": "2026/12/10(木)～2027/2/3(水)23:59の期間で、",
           "evidence": "「長瀬有花」のリバイバルイベントを開催します！",
-          "confidence": 1.0,
+          "confidence": 1,
           "calendar_start": "2026-12-10",
           "calendar_end": "2027-02-03"
         }
@@ -3781,7 +3781,7 @@
           "songs": [],
           "date_text": "12/10(木)～12/23(水)23:59の期間で、",
           "evidence": "オリジナルランキングイベント「Shooter’s Dream 《R.B.P. & 刹那》」を開催します！",
-          "confidence": 1.0,
+          "confidence": 1,
           "calendar_start": "2026-12-10",
           "calendar_end": "2026-12-23"
         },
@@ -3814,7 +3814,7 @@
           ],
           "date_text": "12/10(木)～12/23(水)23:59の期間で、",
           "evidence": "さらに、イベントに合わせて新曲「Yoiya Night」「ゼーレンヴァンデルング -Erinnerung-」「伊邪那美」を追加！",
-          "confidence": 1.0,
+          "confidence": 1,
           "calendar_start": "2026-12-10",
           "calendar_end": null
         },
@@ -3834,7 +3834,7 @@
           "songs": [],
           "date_text": "12/10(木)～12/30(水)の期間で、",
           "evidence": "「ログインボーナス：Shooter’s Dream 《R.B.P. & 刹那》　イベント開催記念ログインボーナス」を開催します！",
-          "confidence": 1.0,
+          "confidence": 1,
           "calendar_start": "2026-12-10",
           "calendar_end": "2026-12-30"
         },
@@ -3871,7 +3871,7 @@
           ],
           "date_text": "12/10(木)～12/30(水)23:59の期間で、",
           "evidence": "テクニカルチャレンジ「Shooter’s Dream 《R.B.P. & 刹那》」を開催します！",
-          "confidence": 1.0,
+          "confidence": 1,
           "calendar_start": "2026-12-10",
           "calendar_end": "2026-12-30"
         },
@@ -3911,7 +3911,7 @@
           "songs": [],
           "date_text": "2026/12/10(木)～2027/1/6(水)の期間で、",
           "evidence": "「12月度 マンスリーミッション」を開催します！",
-          "confidence": 1.0,
+          "confidence": 1,
           "calendar_start": "2026-12-10",
           "calendar_end": "2027-01-06"
         }
@@ -5527,28 +5527,6 @@
         "「クラッシュフィーバー 第二弾」マップは同一内容・期間のコラボイベントに統合しました。",
         "楽曲「Colossus」は「イベント開催にあわせて」追加されるため、イベントの開始日を楽曲追加の開始日としました。終了日は恒久的な追加として設定していません。",
         "リバイバルイベントおよびリバイバルに伴うチュウニズムクエストは開始日のみ明記され、終了日は本文から判断できないため設定していません。"
-      ],
-      "review_reasons": [],
-      "error": null,
-      "validation_errors": [],
-      "attempts": 1,
-      "prompt_version": "40",
-      "status": "extracted",
-      "provider": "openai",
-      "model": "gpt-5.6-luna"
-    },
-    {
-      "source": {
-        "game": "chunithm",
-        "url": "https://info-chunithm.sega.jp/13112/",
-        "date": "2026-09-08",
-        "title": "9/10(木) 全国対戦イベント ～ 第9回「皇帝イベント」開催！"
-      },
-      "content_hash": "580beeb90fb8d0cfdd42a6dea52d26d8acfcbfcaa0da92d298979b6a9bc33e7d",
-      "entries": [],
-      "cancellations": [],
-      "notes": [
-        "全国対戦を使用したランキング形式の告知ですが、対象ゲームで許可されている分類にランキングがないため、eventとして抽出しました。"
       ],
       "review_reasons": [],
       "error": null,
