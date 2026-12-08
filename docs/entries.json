@@ -4,8 +4,30 @@
   "provider": "openai",
   "model": "gpt-5.6-luna",
   "mode": "extraction",
-  "updated_at": "2026-12-07T13:07:03+00:00",
+  "updated_at": "2026-12-08T14:14:03+00:00",
   "articles": [
+    {
+      "source": {
+        "game": "chunithm",
+        "url": "https://info-chunithm.sega.jp/13399/",
+        "date": "2026-12-08",
+        "title": "12/10(木) CHUNITHM Mate PLUSの新要素まとめ！"
+      },
+      "content_hash": "6a662da21d7c3f9590c83f9ae4691cdfff7f0e52f4bf7a3928d5038811932e13",
+      "entries": [],
+      "cancellations": [],
+      "notes": [
+        "記事は「CHUNITHM Mate PLUS」稼働に伴う新機能・新要素の紹介記事であり、個別の告知エントリは作成しない。稼働開始については以前公開した別のお知らせへ誘導しているため、version_launchは作成しない。"
+      ],
+      "review_reasons": [],
+      "error": null,
+      "validation_errors": [],
+      "attempts": 1,
+      "prompt_version": "41",
+      "status": "extracted",
+      "provider": "openai",
+      "model": "gpt-5.6-luna"
+    },
     {
       "source": {
         "game": "chunithm",
@@ -3690,6 +3712,222 @@
       "attempts": 1,
       "prompt_version": "40",
       "status": "needs_review",
+      "provider": "openai",
+      "model": "gpt-5.6-luna"
+    },
+    {
+      "source": {
+        "game": "ongeki",
+        "url": "https://info-ongeki.sega.jp/13482/",
+        "date": "2026-12-08",
+        "title": "12/10(木)「長瀬有花」リバイバルイベント開催！"
+      },
+      "content_hash": "034116ee775be28235b67cc928c85525ffee5722d7f897a7b0fffe370f618969",
+      "entries": [
+        {
+          "title": "「長瀬有花」リバイバルイベント",
+          "type": "event",
+          "subject": "長瀬有花",
+          "label": "リバイバルイベント",
+          "official_name": null,
+          "service": "ongeki",
+          "start_is_deadline": false,
+          "start": "2026-12-10",
+          "start_time": null,
+          "end": "2027-02-03",
+          "end_time": "23:59",
+          "open_ended": false,
+          "songs": [],
+          "date_text": "2026/12/10(木)～2027/2/3(水)23:59の期間で、",
+          "evidence": "「長瀬有花」のリバイバルイベントを開催します！",
+          "confidence": 1.0,
+          "calendar_start": "2026-12-10",
+          "calendar_end": "2027-02-03"
+        }
+      ],
+      "cancellations": [],
+      "notes": [],
+      "review_reasons": [],
+      "error": null,
+      "validation_errors": [],
+      "attempts": 1,
+      "prompt_version": "41",
+      "status": "extracted",
+      "provider": "openai",
+      "model": "gpt-5.6-luna"
+    },
+    {
+      "source": {
+        "game": "ongeki",
+        "url": "https://info-ongeki.sega.jp/13388/",
+        "date": "2026-12-08",
+        "title": "12/10(木)オリジナルランキングイベント「Shooter’s Dream 《R.B.P. ＆ 刹那》」開催！"
+      },
+      "content_hash": "add5d99fd6e7659546d2e9bdd1e3a0f5d8d32d54ead89ba3842caa362c827761",
+      "entries": [
+        {
+          "title": "「Shooter’s Dream 《R.B.P. & 刹那》」オリジナルランキングイベント",
+          "type": "ranking",
+          "subject": "Shooter’s Dream 《R.B.P. & 刹那》",
+          "label": "オリジナルランキングイベント",
+          "official_name": null,
+          "service": "ongeki",
+          "start_is_deadline": false,
+          "start": "2026-12-10",
+          "start_time": null,
+          "end": "2026-12-23",
+          "end_time": "23:59",
+          "open_ended": false,
+          "songs": [],
+          "date_text": "12/10(木)～12/23(水)23:59の期間で、",
+          "evidence": "オリジナルランキングイベント「Shooter’s Dream 《R.B.P. & 刹那》」を開催します！",
+          "confidence": 1.0,
+          "calendar_start": "2026-12-10",
+          "calendar_end": "2026-12-23"
+        },
+        {
+          "title": "「Shooter’s Dream 《R.B.P. & 刹那》」楽曲追加",
+          "type": "song_add",
+          "subject": "Shooter’s Dream 《R.B.P. & 刹那》",
+          "label": "楽曲追加",
+          "official_name": null,
+          "service": "ongeki",
+          "start_is_deadline": false,
+          "start": "2026-12-10",
+          "start_time": null,
+          "end": null,
+          "end_time": null,
+          "open_ended": false,
+          "songs": [
+            {
+              "title": "Yoiya Night",
+              "artist": "曲：EFFY／歌：R.B.P. [九條 楓(CV：佳村 はるか)、逢坂 茜(CV：大空 直美)、珠洲島 有栖(CV：長縄 まりあ)]、刹那[皇城 セツナ(CV：八巻 アンナ)]"
+            },
+            {
+              "title": "ゼーレンヴァンデルング -Erinnerung-",
+              "artist": "曲：ke-ji(CERTIA)／歌：皇城 セツナ(CV：八巻 アンナ)"
+            },
+            {
+              "title": "伊邪那美",
+              "artist": "影虎。"
+            }
+          ],
+          "date_text": "12/10(木)～12/23(水)23:59の期間で、",
+          "evidence": "さらに、イベントに合わせて新曲「Yoiya Night」「ゼーレンヴァンデルング -Erinnerung-」「伊邪那美」を追加！",
+          "confidence": 1.0,
+          "calendar_start": "2026-12-10",
+          "calendar_end": null
+        },
+        {
+          "title": "ログインボーナス：Shooter’s Dream 《R.B.P. & 刹那》　イベント開催記念ログインボーナス",
+          "type": "login_bonus",
+          "subject": "Shooter’s Dream 《R.B.P. & 刹那》",
+          "label": "ログインボーナス",
+          "official_name": "ログインボーナス：Shooter’s Dream 《R.B.P. & 刹那》　イベント開催記念ログインボーナス",
+          "service": "ongeki",
+          "start_is_deadline": false,
+          "start": "2026-12-10",
+          "start_time": null,
+          "end": "2026-12-30",
+          "end_time": null,
+          "open_ended": false,
+          "songs": [],
+          "date_text": "12/10(木)～12/30(水)の期間で、",
+          "evidence": "「ログインボーナス：Shooter’s Dream 《R.B.P. & 刹那》　イベント開催記念ログインボーナス」を開催します！",
+          "confidence": 1.0,
+          "calendar_start": "2026-12-10",
+          "calendar_end": "2026-12-30"
+        },
+        {
+          "title": "「Shooter’s Dream 《R.B.P. & 刹那》」テクニカルチャレンジ",
+          "type": "technical_challenge",
+          "subject": "Shooter’s Dream 《R.B.P. & 刹那》",
+          "label": "テクニカルチャレンジ",
+          "official_name": null,
+          "service": "ongeki",
+          "start_is_deadline": false,
+          "start": "2026-12-10",
+          "start_time": null,
+          "end": "2026-12-30",
+          "end_time": "23:59",
+          "open_ended": false,
+          "songs": [
+            {
+              "title": "ALLNIGHT_DANCER",
+              "artist": null
+            },
+            {
+              "title": "Crazy Party Rush",
+              "artist": null
+            },
+            {
+              "title": "Stargazing Dreamer",
+              "artist": null
+            },
+            {
+              "title": "μάγια",
+              "artist": null
+            }
+          ],
+          "date_text": "12/10(木)～12/30(水)23:59の期間で、",
+          "evidence": "テクニカルチャレンジ「Shooter’s Dream 《R.B.P. & 刹那》」を開催します！",
+          "confidence": 1.0,
+          "calendar_start": "2026-12-10",
+          "calendar_end": "2026-12-30"
+        },
+        {
+          "title": "「Shooter’s Dream 《R.B.P. & 刹那》」チャプター",
+          "type": "chapter_add",
+          "subject": "Shooter’s Dream 《R.B.P. & 刹那》",
+          "label": "チャプター追加",
+          "official_name": null,
+          "service": "ongeki",
+          "start_is_deadline": false,
+          "start": "2026-12-10",
+          "start_time": null,
+          "end": null,
+          "end_time": null,
+          "open_ended": false,
+          "songs": [],
+          "date_text": "12/10(木)～12/23(水)23:59の期間で、",
+          "evidence": "Shooter’s Dream 《R.B.P. & 刹那》のチャプターでは、イベントストーリーが追加されます。",
+          "confidence": 0.94,
+          "calendar_start": "2026-12-10",
+          "calendar_end": null
+        },
+        {
+          "title": "12月度 マンスリーミッション",
+          "type": "mission",
+          "subject": "12月度 マンスリーミッション",
+          "label": "ミッション",
+          "official_name": "12月度 マンスリーミッション",
+          "service": "ongeki",
+          "start_is_deadline": false,
+          "start": "2026-12-10",
+          "start_time": null,
+          "end": "2027-01-06",
+          "end_time": null,
+          "open_ended": false,
+          "songs": [],
+          "date_text": "2026/12/10(木)～2027/1/6(水)の期間で、",
+          "evidence": "「12月度 マンスリーミッション」を開催します！",
+          "confidence": 1.0,
+          "calendar_start": "2026-12-10",
+          "calendar_end": "2027-01-06"
+        }
+      ],
+      "cancellations": [],
+      "notes": [
+        "年のない12/10、12/23、12/30は、記事日付が2026-12-08であり、本文の2026/12/10および曜日表記と整合するため2026年として補完しました。",
+        "「楽曲追加！」はランキングイベントに合わせた追加と明記されているため、イベントと同じ開始日を設定しました。",
+        "イベントストーリーの追加は、イベントチャプター内の直接告知としてchapter_addに分類しました。"
+      ],
+      "review_reasons": [],
+      "error": null,
+      "validation_errors": [],
+      "attempts": 1,
+      "prompt_version": "41",
+      "status": "extracted",
       "provider": "openai",
       "model": "gpt-5.6-luna"
     },
