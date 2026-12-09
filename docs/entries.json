@@ -4,7 +4,7 @@
   "provider": "openai",
   "model": "gpt-5.6-luna",
   "mode": "extraction",
-  "updated_at": "2026-12-08T14:14:03+00:00",
+  "updated_at": "2026-12-09T16:26:27+00:00",
   "articles": [
     {
       "source": {
@@ -548,26 +548,6 @@
           "confidence": 1,
           "calendar_start": "2026-11-26",
           "calendar_end": null
-        },
-        {
-          "title": "「Mate 5th」ミッション",
-          "type": "mission",
-          "subject": "Mate 5th",
-          "label": "ミッション",
-          "official_name": null,
-          "service": "chunithm",
-          "start_is_deadline": false,
-          "start": "2026-11-26",
-          "start_time": null,
-          "end": "2026-12-09",
-          "end_time": null,
-          "open_ended": false,
-          "songs": [],
-          "date_text": "2026年11月26日(木)～2026年12月9日(水)の期間で「Mate 5th」ミッションが出現します！",
-          "evidence": "「Mate 5th」ミッションが出現！\n2026年11月26日(木)～2026年12月9日(水)の期間で「Mate 5th」ミッションが出現します！",
-          "confidence": 1,
-          "calendar_start": "2026-11-26",
-          "calendar_end": "2026-12-09"
         },
         {
           "title": "楽曲一般開放",
@@ -1196,77 +1176,7 @@
         "title": "10/29(木)「ゲーセン少女と異文化交流」コラボイベント開催！"
       },
       "content_hash": "dde4a5a95ab39a160469d7595405860ed6acbaf812b546a354ca11ace71a01e6",
-      "entries": [
-        {
-          "title": "「ゲーセン少女と異文化交流」コラボイベント",
-          "type": "event",
-          "subject": "ゲーセン少女と異文化交流",
-          "label": "コラボイベント",
-          "official_name": null,
-          "service": "chunithm",
-          "start_is_deadline": false,
-          "start": "2026-10-29",
-          "start_time": null,
-          "end": "2026-12-09",
-          "end_time": null,
-          "open_ended": false,
-          "songs": [],
-          "date_text": "2026年10月29日(木)～2026年12月9\n日(水)までの期間で",
-          "evidence": "2026年10月29日(木)～2026年12月9\n日(水)までの期間で\n「ゲーセン少女と異文化交流」\nとのコラボイベントを開催！\n「ゲーセン少女と異文化交流」マップが開放されます！",
-          "confidence": 1,
-          "calendar_start": "2026-10-29",
-          "calendar_end": "2026-12-09"
-        },
-        {
-          "title": "「ゲーセン少女と異文化交流」楽曲追加",
-          "type": "song_add",
-          "subject": "ゲーセン少女と異文化交流",
-          "label": "楽曲追加",
-          "official_name": null,
-          "service": "chunithm",
-          "start_is_deadline": false,
-          "start": "2026-10-29",
-          "start_time": null,
-          "end": null,
-          "end_time": null,
-          "open_ended": false,
-          "songs": [
-            {
-              "title": "ふたりのスタートボタン",
-              "artist": null
-            },
-            {
-              "title": "Amusing Flavor",
-              "artist": null
-            }
-          ],
-          "date_text": "2026年10月29日(木)～2026年12月9\n日(水)までの期間で",
-          "evidence": "イベント開催にあわせて、\n楽曲「ふたりのスタートボタン」「Amusing Flavor」が追加！",
-          "confidence": 1,
-          "calendar_start": "2026-10-29",
-          "calendar_end": null
-        },
-        {
-          "title": "「ゲーセン少女と異文化交流」チュウニズムクエスト",
-          "type": "quest",
-          "subject": "ゲーセン少女と異文化交流",
-          "label": "チュウニズムクエスト",
-          "official_name": null,
-          "service": "chunithm",
-          "start_is_deadline": false,
-          "start": "2026-10-29",
-          "start_time": null,
-          "end": "2026-12-09",
-          "end_time": null,
-          "open_ended": false,
-          "songs": [],
-          "date_text": "2026年10月29日(木)～2026年12月9\n日(水)までの期間で",
-          "evidence": "今回のコラボイベントと同時にチュウニズムクエストが発生！\nイベント期間中に、対象キャラクターのランクを上げると、称号がゲットできます！",
-          "confidence": 1,
-          "calendar_start": "2026-10-29",
-          "calendar_end": "2026-12-09"
-        }
-      ],
+      "entries": [],
       "cancellations": [],
       "notes": [
         "コラボイベントと同一内容・期間のイベントマップはイベントに統合しました。",
@@ -1327,46 +1237,6 @@
           "confidence": 0.99,
           "calendar_start": "2026-10-29",
           "calendar_end": null
-        },
-        {
-          "title": "「Muse Dash」リバイバルイベント",
-          "type": "event",
-          "subject": "Muse Dash",
-          "label": "リバイバルイベント",
-          "official_name": null,
-          "service": "chunithm",
-          "start_is_deadline": false,
-          "start": "2026-10-29",
-          "start_time": null,
-          "end": "2026-12-09",
-          "end_time": null,
-          "open_ended": false,
-          "songs": [],
-          "date_text": "そして、2026年10月29日(木)～2026年12月9日(水)までの期間で  \n『Muse Dash』\nリバイバルイベントを開催！",
-          "evidence": "そして、2026年10月29日(木)～2026年12月9日(水)までの期間で  \n『Muse Dash』\nリバイバルイベントを開催！\n「Muse Dash」マップに新たなマップが追加されて再登場します！",
-          "confidence": 0.99,
-          "calendar_start": "2026-10-29",
-          "calendar_end": "2026-12-09"
-        },
-        {
-          "title": "「Muse Dash」チュウニズムクエスト",
-          "type": "quest",
-          "subject": "Muse Dash",
-          "label": "チュウニズムクエスト",
-          "official_name": null,
-          "service": "chunithm",
-          "start_is_deadline": false,
-          "start": "2026-10-29",
-          "start_time": null,
-          "end": "2026-12-09",
-          "end_time": null,
-          "open_ended": false,
-          "songs": [],
-          "date_text": "今回のコラボイベントと同時にチュウニズムクエストも再登場！",
-          "evidence": "今回のコラボイベントと同時にチュウニズムクエストも再登場！  \nイベント期間中に、対象キャラクターのランクを上げると、称号がゲットできます！",
-          "confidence": 0.95,
-          "calendar_start": "2026-10-29",
-          "calendar_end": "2026-12-09"
         }
       ],
       "cancellations": [],
@@ -1445,26 +1315,6 @@
           "confidence": 1,
           "calendar_start": "2026-10-22",
           "calendar_end": null
-        },
-        {
-          "title": "「ロシェの配信部屋」マップ拡張",
-          "type": "map_add",
-          "subject": "ロシェの配信部屋",
-          "label": "マップ拡張",
-          "official_name": null,
-          "service": "chunithm",
-          "start_is_deadline": false,
-          "start": "2026-10-22",
-          "start_time": null,
-          "end": "2026-12-09",
-          "end_time": null,
-          "open_ended": false,
-          "songs": [],
-          "date_text": "2026年10月22日(木)～2026年12月9日(水)の期間で、",
-          "evidence": "「ロシェの配信部屋」マップに新たなマップが追加されて再登場します！",
-          "confidence": 1,
-          "calendar_start": "2026-10-22",
-          "calendar_end": "2026-12-09"
         }
       ],
       "cancellations": [],
@@ -1488,77 +1338,7 @@
         "title": "10/22(木)「P丸様。」コラボイベント開催！"
       },
       "content_hash": "3046a367c833083cfa5991997824b35502e3ad804e80d7386595d6daffb5e53a",
-      "entries": [
-        {
-          "title": "「P丸様。」コラボイベント",
-          "type": "event",
-          "subject": "P丸様。",
-          "label": "コラボイベント",
-          "official_name": null,
-          "service": "chunithm",
-          "start_is_deadline": false,
-          "start": "2026-10-22",
-          "start_time": null,
-          "end": "2026-12-09",
-          "end_time": null,
-          "open_ended": false,
-          "songs": [],
-          "date_text": "2026年10月22日(木)～2026年12月9日(水)までの期間で",
-          "evidence": "2026年10月22日(木)～2026年12月9日(水)までの期間で\n「P丸様。」\nとのコラボイベントを開催！\n「P丸様。」マップが開放されます！",
-          "confidence": 1,
-          "calendar_start": "2026-10-22",
-          "calendar_end": "2026-12-09"
-        },
-        {
-          "title": "「P丸様。」楽曲追加",
-          "type": "song_add",
-          "subject": "P丸様。",
-          "label": "楽曲追加",
-          "official_name": null,
-          "service": "chunithm",
-          "start_is_deadline": false,
-          "start": "2026-10-22",
-          "start_time": null,
-          "end": null,
-          "end_time": null,
-          "open_ended": false,
-          "songs": [
-            {
-              "title": "P-KATSU",
-              "artist": null
-            },
-            {
-              "title": "天天天国地獄国 (feat. ななひら & P丸様。)",
-              "artist": null
-            }
-          ],
-          "date_text": "2026年10月22日(木)～2026年12月9日(水)までの期間で",
-          "evidence": "イベント開催にあわせて、\n楽曲「P-KATSU」「天天天国地獄国 (feat. ななひら & P丸様。)」が追加！",
-          "confidence": 1,
-          "calendar_start": "2026-10-22",
-          "calendar_end": null
-        },
-        {
-          "title": "「P丸様。」チュウニズムクエスト",
-          "type": "quest",
-          "subject": "P丸様。",
-          "label": "チュウニズムクエスト",
-          "official_name": null,
-          "service": "chunithm",
-          "start_is_deadline": false,
-          "start": "2026-10-22",
-          "start_time": null,
-          "end": "2026-12-09",
-          "end_time": null,
-          "open_ended": false,
-          "songs": [],
-          "date_text": "2026年10月22日(木)～2026年12月9日(水)までの期間で",
-          "evidence": "今回のコラボイベントと同時にチュウニズムクエストが発生！\nイベント期間中に、対象キャラクターのランクを上げると、称号がゲットできます！",
-          "confidence": 0.98,
-          "calendar_start": "2026-10-22",
-          "calendar_end": "2026-12-09"
-        }
-      ],
+      "entries": [],
       "cancellations": [],
       "notes": [
         "「P丸様。」マップは同一内容・期間のコラボイベントに統合しました。",
@@ -1631,26 +1411,6 @@
           "confidence": 1,
           "calendar_start": "2026-10-08",
           "calendar_end": null
-        },
-        {
-          "title": "アバターコスチューム",
-          "type": "avatar_costume",
-          "subject": null,
-          "label": "アバターコスチューム",
-          "official_name": null,
-          "service": "chunithm",
-          "start_is_deadline": false,
-          "start": "2026-10-08",
-          "start_time": null,
-          "end": "2026-12-09",
-          "end_time": null,
-          "open_ended": false,
-          "songs": [],
-          "date_text": "2026年10月8日(木)～2026年12月9日(水)の期間で、",
-          "evidence": "アバターコスチューム追加！\n2026年10月8日(木)～2026年12月9日(水)の期間で、\n「アバターチャンス」「おかわりボーナス」に以下のコスチュームが追加されます！\n今回の期間追加されるコスチューム一覧\nウェア：カメラマンの服\nバック：ブルーバック\nヘッド：カメラマンの帽子\nフロント：ライトスタンドと反射板\nバック：グリーンバック\nアイテム：ストロボ",
-          "confidence": 1,
-          "calendar_start": "2026-10-08",
-          "calendar_end": "2026-12-09"
         },
         {
           "title": "Linked Gate AMAZON発見条件緩和",
@@ -2006,6 +1766,104 @@
       "validation_errors": [],
       "attempts": 1,
       "prompt_version": "40",
+      "status": "extracted",
+      "provider": "openai",
+      "model": "gpt-5.6-luna"
+    },
+    {
+      "source": {
+        "game": "maimai",
+        "url": "https://info-maimai.sega.jp/9887/",
+        "date": "2026-12-09",
+        "title": "12/10(木)「CHUNITHMちほー5」オープン！"
+      },
+      "content_hash": "1a708b4826f9901c0ef47b396622c7055222bdd92678da0e5a469789cabf16a1",
+      "entries": [
+        {
+          "title": "CHUNITHMちほー5",
+          "type": "area_add",
+          "subject": "CHUNITHMちほー5",
+          "label": "ちほー追加",
+          "official_name": null,
+          "service": "maimai",
+          "start_is_deadline": false,
+          "start": "2026-12-10",
+          "start_time": null,
+          "end": "2027-03-17",
+          "end_time": null,
+          "open_ended": false,
+          "songs": [],
+          "date_text": "2026年12月10日(木)より、\n「CHUNITHMちほー5」\nがオープンします！",
+          "evidence": "「CHUNITHMちほー5」オープン！\n(2026/12/10～2027/3/17)",
+          "confidence": 1,
+          "calendar_start": "2026-12-10",
+          "calendar_end": "2027-03-17"
+        },
+        {
+          "title": "「CHUNITHMちほー5」楽曲追加",
+          "type": "song_add",
+          "subject": "CHUNITHMちほー5",
+          "label": "楽曲追加",
+          "official_name": null,
+          "service": "maimai",
+          "start_is_deadline": false,
+          "start": "2026-12-10",
+          "start_time": "10:00",
+          "end": null,
+          "end_time": null,
+          "open_ended": false,
+          "songs": [
+            {
+              "title": "メッちゅう殴打",
+              "artist": "STEAKA feat.山田じぇみ子"
+            }
+          ],
+          "date_text": "2026年12月10日(木)より、",
+          "evidence": "イベント開催にあわせて\n「オンゲキ＆CHUNITHM」に新曲「メッちゅう殴打」が追加！",
+          "confidence": 1,
+          "calendar_start": "2026-12-10",
+          "calendar_end": null
+        },
+        {
+          "title": "「CHUNITHMちほー5」楽曲追加",
+          "type": "song_add",
+          "subject": "CHUNITHMちほー5",
+          "label": "楽曲追加",
+          "official_name": null,
+          "service": "maimai",
+          "start_is_deadline": false,
+          "start": "2026-12-10",
+          "start_time": "10:00",
+          "end": null,
+          "end_time": null,
+          "open_ended": false,
+          "songs": [
+            {
+              "title": "Elusive Enforcer",
+              "artist": "K-forest vs. Reku Mochizuki"
+            },
+            {
+              "title": "うたかたのせかいで",
+              "artist": "DJ Raisei vs. Setca. feat.nayuta"
+            }
+          ],
+          "date_text": "2026年12月10日(木)より、",
+          "evidence": "さらに、ちほーを進めることで楽曲「Elusive Enforcer」「うたかたのせかいで」がプレイできるほか、",
+          "confidence": 1,
+          "calendar_start": "2026-12-10",
+          "calendar_end": null
+        }
+      ],
+      "cancellations": [],
+      "notes": [
+        "「CHUNITHMちほー5」のちほー追加と、同ちほーに関連する楽曲追加を分離しました。イベント開催にあわせて追加される「メッちゅう殴打」と、ちほーを進めることでプレイできる2曲は獲得条件が異なるため、楽曲追加を別エントリにしました。",
+        "楽曲やコレクションの追加時刻として本文に「当日の午前10時頃」とあるため、楽曲追加のstart_timeを10:00としました。"
+      ],
+      "review_reasons": [],
+      "error": null,
+      "validation_errors": [],
+      "attempts": 1,
+      "prompt_version": "41",
       "status": "extracted",
       "provider": "openai",
       "model": "gpt-5.6-luna"
@@ -3185,83 +3043,6 @@
       },
       "content_hash": "1735561d09a364a30d859129ca8a292d0db40149535c09df3d0b0970d411a63b",
       "entries": [
-        {
-          "title": "k4sen ＆ Diverse Systemちほー2",
-          "type": "area_add",
-          "subject": "k4sen ＆ Diverse Systemちほー2",
-          "label": "ちほー追加",
-          "official_name": null,
-          "service": "maimai",
-          "start_is_deadline": false,
-          "start": "2026-10-02",
-          "start_time": null,
-          "end": "2026-12-09",
-          "end_time": null,
-          "open_ended": false,
-          "songs": [],
-          "date_text": "2026年10月2日(金)より、\n「k4sen ＆ Diverse Systemちほー2」\nがオープンします！！",
-          "evidence": "「k4sen ＆ Diverse Systemちほー2」オープン！\n(10/2～12/9)\n「ちほー」を進むことで、楽曲や「つあーメンバー」「ネームプレート」「フレーム」を獲得できます。",
-          "confidence": 0.99,
-          "calendar_start": "2026-10-02",
-          "calendar_end": "2026-12-09"
-        },
-        {
-          "title": "「k4sen ＆ Diverse Systemちほー2」楽曲追加",
-          "type": "song_add",
-          "subject": "k4sen ＆ Diverse Systemちほー2",
-          "label": "楽曲追加",
-          "official_name": null,
-          "service": "maimai",
-          "start_is_deadline": false,
-          "start": "2026-10-02",
-          "start_time": null,
-          "end": null,
-          "end_time": null,
-          "open_ended": false,
-          "songs": [
-            {
-              "title": "All Over Again",
-              "artist": "Zekk"
-            },
-            {
-              "title": "Energy",
-              "artist": "Ryo Nakamura"
-            },
-            {
-              "title": "Crossfire",
-              "artist": "Blacklolita"
-            },
-            {
-              "title": "RE!NCARN4T10N",
-              "artist": "xi"
-            }
-          ],
-          "date_text": "2026年10月2日(金)より、",
-          "evidence": "イベント開催にあわせて\n「ゲーム＆バラエティ」に新曲「All Over Again」「Energy」が追加されます！\nそして同日より、「Diverse Systemちほー」コラボ第1弾が復刻開催されるほか、\nオトモダチ対戦 シーズン29が開催されます！\n詳しくはコチラ！\n新曲追加！！\nゲーム＆バラエティ\nAll Over Again\nZekk\nEnergy\nRyo Nakamura\n「k4sen ＆ Diverse Systemちほー2」オープン！\n(10/2～12/9)\n「ちほー」を進むことで、楽曲や「つあーメンバー」「ネームプレート」「フレーム」を獲得できます。\nちほーで手に入るつあーメンバーをセットして、どんどんちほーを進もう！\n「k4sen ＆ Diverse Systemちほー2」で手に入る楽曲や「つあーメンバー」とコレクションはコチラ！\n※「k4sen ＆ Diverse Systemちほー2」を進めるには、ゲームデータを保存する「Aime」が必要です。\n『maimai でらっくす』の遊び方や「Aime」については、あそびかたページをチェック！\nゲーム＆バラエティ\nCrossfire\nBlacklolita\nRE!NCARN4T10N\nxi",
-          "confidence": 0.99,
-          "calendar_start": "2026-10-02",
-          "calendar_end": null
-        },
-        {
-          "title": "「Diverse System」リバイバルイベント",
-          "type": "event",
-          "subject": "Diverse System",
-          "label": "リバイバルイベント",
-          "official_name": null,
-          "service": "maimai",
-          "start_is_deadline": false,
-          "start": "2026-10-02",
-          "start_time": null,
-          "end": "2026-12-09",
-          "end_time": null,
-          "open_ended": false,
-          "songs": [],
-          "date_text": "2026年10月2日(金)より、過去に開催していた「Diverse Systemちほー」が復刻開催されます。",
-          "evidence": "そして同日より、「Diverse Systemちほー」コラボ第1弾が復刻開催されるほか、\nオトモダチ対戦 シーズン29が開催されます！",
-          "confidence": 0.99,
-          "calendar_start": "2026-10-02",
-          "calendar_end": "2026-12-09"
-        },
         {
           "title": "「オトモダチ対戦 シーズン26」楽曲一般開放",
           "type": "song_unlock",
@@ -4525,28 +4306,7 @@
         "title": "ALL.Net緊急メンテナンスに伴う一部イベント期間の変更につきまして"
       },
       "content_hash": "22128b86b0be2f4b8c6d0366a1136fffc59a58d6018e658c6b2592b302edf3b7",
-      "entries": [
-        {
-          "title": "11月度 マンスリーミッション",
-          "type": "mission",
-          "subject": "11月度 マンスリーミッション",
-          "label": "ミッション",
-          "official_name": "11月度 マンスリーミッション",
-          "service": "ongeki",
-          "start_is_deadline": false,
-          "start": "2026-10-29",
-          "start_time": null,
-          "end": "2026-12-09",
-          "end_time": null,
-          "open_ended": false,
-          "songs": [],
-          "date_text": "10/29(木)より開催しておりました「11月度 マンスリーミッション」につきまして、開催期間を**2026/12/9(水)**まで延長させていただきます。",
-          "evidence": "10/29(木)より開催しておりました「11月度 マンスリーミッション」につきまして、開催期間を\n2026/12/9(水)\nまで延長させていただきます。",
-          "confidence": 0.99,
-          "calendar_start": "2026-10-29",
-          "calendar_end": "2026-12-09"
-        }
-      ],
+      "entries": [],
       "cancellations": [],
       "notes": [
         "「11月度 マンスリーミッション」の開始年は、記事の公開日および延長後の日付が2026年であることから2026年として補完しました。",
@@ -5091,28 +4851,7 @@
         "title": "10/1(木)「La prière」リバイバルイベント ＆ 10月度マンスリーミッション開催！"
       },
       "content_hash": "d5c37bdf3f1689f759c538007bb43539ca7ed00ef8e058259a1d9b80963a6eeb",
-      "entries": [
-        {
-          "title": "「La prière」リバイバルイベント",
-          "type": "event",
-          "subject": "La prière",
-          "label": "リバイバルイベント",
-          "official_name": null,
-          "service": "ongeki",
-          "start_is_deadline": false,
-          "start": "2026-10-01",
-          "start_time": null,
-          "end": "2026-12-09",
-          "end_time": "23:59",
-          "open_ended": false,
-          "songs": [],
-          "date_text": "10/1(木)～12/9(水)23:59の期間で、",
-          "evidence": "シルバージュエルイベント「La prière」のリバイバルイベント\nを開催します！",
-          "confidence": 0.99,
-          "calendar_start": "2026-10-01",
-          "calendar_end": "2026-12-09"
-        }
-      ],
+      "entries": [],
       "cancellations": [],
       "notes": [
         "年は記事公開日が2026-09-29であり、本文の日付の曜日（10/1(木)、12/9(水)、10/28(水)）とも整合するため2026年と判断しました。"
@@ -5599,34 +5338,6 @@
       "attempts": 1,
       "prompt_version": "40",
       "status": "extracted",
-      "provider": "openai",
-      "model": "gpt-5.6-luna"
-    },
-    {
-      "source": {
-        "game": "maimai",
-        "url": "https://info-maimai.sega.jp/9573/",
-        "date": "2026-09-09",
-        "title": "9/17(木)「野原ひろし 昼メシの流儀 ちほー」オープン！"
-      },
-      "content_hash": "ce6daf072eda9213031c217c743a0c104ff6f9bec6eae27d6a3aaf4bda40b2f6",
-      "entries": [],
-      "cancellations": [],
-      "notes": [
-        "記事の公開日が2026-09-09で、本文の9/17(木)および9/17～11/19を2026年の日付として補完しました。",
-        "コラボイベントと同一内容・期間の「野原ひろし 昼メシの流儀 ちほー」は、コラボイベントに統合しました。",
-        "楽曲はコラボイベントに伴う追加として、イベントと同じ対象名を設定しました。楽曲追加時刻は本文の「当日の午前10時頃」から10:00としました。",
-        "新バージョンの稼働開始は本文末尾で別記事へ誘導されているため、この記事からversion_launchは作成していません。"
-      ],
-      "review_reasons": [
-        "エントリ1: evidenceの原文根拠を確認できません。",
-        "エントリ2: evidenceの原文根拠を確認できません。"
-      ],
-      "error": null,
-      "validation_errors": [],
-      "attempts": 1,
-      "prompt_version": "40",
-      "status": "needs_review",
       "provider": "openai",
       "model": "gpt-5.6-luna"
     },
