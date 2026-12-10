@@ -31,7 +31,7 @@
           "songs": [],
           "date_text": "本日2026年12月10日(木)より、CHUNITHM がさらに大型バージョンアップ！",
           "evidence": "『CHUNITHM Mate PLUS（チュウニズム メイト プラス）』順次稼働開始いたします！！",
-          "confidence": 1.0,
+          "confidence": 1,
           "calendar_start": "2026-12-10",
           "calendar_end": null
         },
@@ -51,7 +51,7 @@
           "songs": [],
           "date_text": "2026年12月10日(木)～2027年2月3日(水)の期間で、",
           "evidence": "『超かぐや姫！』とのコラボイベントを実施します！",
-          "confidence": 1.0,
+          "confidence": 1,
           "calendar_start": "2026-12-10",
           "calendar_end": "2027-02-03"
         },
@@ -80,7 +80,7 @@
           ],
           "date_text": "2026年12月10日(木)～2027年2月3日(水)の期間で、",
           "evidence": "『超かぐや姫！』より、コチラの楽曲がチュウニズムに登場します！",
-          "confidence": 1.0,
+          "confidence": 1,
           "calendar_start": "2026-12-10",
           "calendar_end": null
         },
@@ -100,7 +100,7 @@
           "songs": [],
           "date_text": "2026年12月10日(木)～2027年2月3日(水)の期間で、",
           "evidence": "さらに、今回のコラボイベントと同時にチュウニズムクエストが発生！",
-          "confidence": 1.0,
+          "confidence": 1,
           "calendar_start": "2026-12-10",
           "calendar_end": "2027-02-03"
         },
@@ -120,7 +120,7 @@
           "songs": [],
           "date_text": "2026年12月10日(木)より、",
           "evidence": "「からめる」とのコラボイベントを実施します！",
-          "confidence": 1.0,
+          "confidence": 1,
           "calendar_start": "2026-12-10",
           "calendar_end": null
         },
@@ -149,7 +149,7 @@
           ],
           "date_text": "2026年12月10日(木)より、",
           "evidence": "「からめる」より、コチラの楽曲がチュウニズムに登場します！",
-          "confidence": 1.0,
+          "confidence": 1,
           "calendar_start": "2026-12-10",
           "calendar_end": null
         },
@@ -169,7 +169,7 @@
           "songs": [],
           "date_text": "2026年12月10日(木)より、",
           "evidence": "さらに、今回のコラボイベントと同時にチュウニズムクエストが発生！",
-          "confidence": 1.0,
+          "confidence": 1,
           "calendar_start": "2026-12-10",
           "calendar_end": null
         },
@@ -189,7 +189,7 @@
           "songs": [],
           "date_text": "2026年12月10日(木)～2027年2月3日(水)の期間で、",
           "evidence": "「HARDCORE TANO*C」との第二弾コラボイベントを実施します！",
-          "confidence": 1.0,
+          "confidence": 1,
           "calendar_start": "2026-12-10",
           "calendar_end": "2027-02-03"
         },
@@ -246,7 +246,7 @@
           "songs": [],
           "date_text": "2026年12月10日(木)～2027年2月3日(水)の期間で、",
           "evidence": "「ダンジョン飯」「デート・ア・ライブV」が再登場します！",
-          "confidence": 1.0,
+          "confidence": 1,
           "calendar_start": "2026-12-10",
           "calendar_end": "2027-02-03"
         },
@@ -326,7 +326,7 @@
           "songs": [],
           "date_text": "2026年12月10日(木)より、",
           "evidence": "新マップ「Mate ep. V」が登場！",
-          "confidence": 1.0,
+          "confidence": 1,
           "calendar_start": "2026-12-10",
           "calendar_end": null
         },
@@ -367,7 +367,7 @@
           ],
           "date_text": "2026年12月10日(木)より、",
           "evidence": "「Mate ep. V」では、こちらの楽曲が課題曲としてプレイできます。",
-          "confidence": 1.0,
+          "confidence": 1,
           "calendar_start": "2026-12-10",
           "calendar_end": null
         },
@@ -387,7 +387,7 @@
           "songs": [],
           "date_text": "2026年12月10日(木)より、",
           "evidence": "マップ「Encounters with Mates ep. I」に新たなマップが追加！",
-          "confidence": 1.0,
+          "confidence": 1,
           "calendar_start": "2026-12-10",
           "calendar_end": null
         },
@@ -447,7 +447,7 @@
           "songs": [],
           "date_text": "2026年12月10日(木)～2027年2月17日(水)の期間で、",
           "evidence": "「アバターチャンス」「おかわりボーナス」に以下のコスチュームが追加されます！",
-          "confidence": 1.0,
+          "confidence": 1,
           "calendar_start": "2026-12-10",
           "calendar_end": "2027-02-17"
         },
@@ -520,7 +520,7 @@
           "songs": [],
           "date_text": "2026年12月10日(木)より、",
           "evidence": "「Linked Gate PARADISE」の発見条件が緩和され、マップの完走が不要になります。",
-          "confidence": 1.0,
+          "confidence": 1,
           "calendar_start": "2026-12-10",
           "calendar_end": null
         },
@@ -540,7 +540,7 @@
           "songs": [],
           "date_text": "2026年12月10日(木)～12月23日(水)の期間中に",
           "evidence": "【祝】Mate PLUS ログインボーナス登場！",
-          "confidence": 1.0,
+          "confidence": 1,
           "calendar_start": "2026-12-10",
           "calendar_end": "2026-12-23"
         },
@@ -560,7 +560,7 @@
           "songs": [],
           "date_text": "2026年12月10日(木)～2027年1月6日(水)の期間で",
           "evidence": "「Mate PLUS 1st」ミッションが出現します！",
-          "confidence": 1.0,
+          "confidence": 1,
           "calendar_start": "2026-12-10",
           "calendar_end": "2027-01-06"
         }
@@ -4047,34 +4047,6 @@
       "notes": [],
       "review_reasons": [
         "取り消し1: 元エントリとの照合が必要です。"
-      ],
-      "error": null,
-      "validation_errors": [],
-      "attempts": 1,
-      "prompt_version": "40",
-      "status": "needs_review",
-      "provider": "openai",
-      "model": "gpt-5.6-luna"
-    },
-    {
-      "source": {
-        "game": "maimai",
-        "url": "https://info-maimai.sega.jp/9577/",
-        "date": "2026-09-10",
-        "title": "9/17(木)「超かぐや姫！ちほー」オープン！"
-      },
-      "content_hash": "67b40d9f4dc39dcc43f4a9f1b7cc0749041438c77a37c9c81c3aa23c731da61a",
-      "entries": [],
-      "cancellations": [],
-      "notes": [
-        "記事公開日が2026-09-10で、本文の日付に年がないため2026年として補完した。",
-        "「超かぐや姫！ちほー」は同一内容・期間のコラボイベントに統合した。",
-        "コラボ楽曲はイベントとは別のsong_addエントリとして抽出した。楽曲追加時刻は本文の「当日の午前10時頃」から10:00とした。",
-        "本文末尾の新バージョン稼働への言及は別記事への誘導・背景説明のため、version_launchエントリは作成していない。"
-      ],
-      "review_reasons": [
-        "エントリ1: evidenceの原文根拠を確認できません。",
-        "エントリ2: evidenceの原文根拠を確認できません。"
       ],
       "error": null,
       "validation_errors": [],
