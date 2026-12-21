@@ -4,8 +4,98 @@
   "provider": "openai",
   "model": "gpt-5.6-luna",
   "mode": "extraction",
-  "updated_at": "2026-12-15T04:06:04+00:00",
+  "updated_at": "2026-12-21T10:23:56+00:00",
   "articles": [
+    {
+      "source": {
+        "game": "chunithm",
+        "url": "https://info-chunithm.sega.jp/13416/",
+        "date": "2026-12-21",
+        "title": "12/24(木)「わたしが恋人になれるわけないじゃん、ムリムリ!（※ムリじゃなかった!?）」コラボイベント開催！"
+      },
+      "content_hash": "f43009946c09304695144dfa6ec7fd8c11901e1608ae2c1a58bb57afc7a52a33",
+      "entries": [
+        {
+          "title": "「わたしが恋人になれるわけないじゃん、ムリムリ!（※ムリじゃなかった!?）」コラボイベント",
+          "type": "event",
+          "subject": "わたしが恋人になれるわけないじゃん、ムリムリ!（※ムリじゃなかった!?）",
+          "label": "コラボイベント",
+          "official_name": null,
+          "service": "chunithm",
+          "start_is_deadline": false,
+          "start": "2026-12-24",
+          "start_time": null,
+          "end": "2027-02-03",
+          "end_time": null,
+          "open_ended": false,
+          "songs": [],
+          "date_text": "2026年12月24日(木)～2027年2月3\n日(水)までの期間で",
+          "evidence": "2026年12月24日(木)～2027年2月3\n日(水)までの期間で\n「わたしが恋人になれるわけないじゃん、ムリムリ!（※ムリじゃなかった!?）」\nとのコラボイベントを開催！\n「わたしが恋人になれるわけないじゃん、ムリムリ!（※ムリじゃなかった!?）」マップが開放されます！",
+          "confidence": 0.99,
+          "calendar_start": "2026-12-24",
+          "calendar_end": "2027-02-03"
+        },
+        {
+          "title": "「わたしが恋人になれるわけないじゃん、ムリムリ!（※ムリじゃなかった!?）」楽曲追加",
+          "type": "song_add",
+          "subject": "わたしが恋人になれるわけないじゃん、ムリムリ!（※ムリじゃなかった!?）",
+          "label": "楽曲追加",
+          "official_name": null,
+          "service": "chunithm",
+          "start_is_deadline": false,
+          "start": "2026-12-24",
+          "start_time": null,
+          "end": null,
+          "end_time": null,
+          "open_ended": false,
+          "songs": [
+            {
+              "title": "ムリムリ進化論",
+              "artist": null
+            }
+          ],
+          "date_text": "2026年12月24日(木)～2027年2月3\n日(水)までの期間で",
+          "evidence": "イベント開催にあわせて、楽曲「ムリムリ進化論」が追加！",
+          "confidence": 0.98,
+          "calendar_start": "2026-12-24",
+          "calendar_end": null
+        },
+        {
+          "title": "「わたしが恋人になれるわけないじゃん、ムリムリ!（※ムリじゃなかった!?）」チュウニズムクエスト",
+          "type": "quest",
+          "subject": "わたしが恋人になれるわけないじゃん、ムリムリ!（※ムリじゃなかった!?）",
+          "label": "チュウニズムクエスト",
+          "official_name": null,
+          "service": "chunithm",
+          "start_is_deadline": false,
+          "start": "2026-12-24",
+          "start_time": null,
+          "end": "2027-02-03",
+          "end_time": null,
+          "open_ended": false,
+          "songs": [],
+          "date_text": "2026年12月24日(木)～2027年2月3\n日(水)までの期間で",
+          "evidence": "今回のコラボイベントと同時にチュウニズムクエストが発生！\nイベント期間中に、対象キャラクターのランクを上げると、称号がゲットできます！",
+          "confidence": 0.97,
+          "calendar_start": "2026-12-24",
+          "calendar_end": "2027-02-03"
+        }
+      ],
+      "cancellations": [],
+      "notes": [
+        "コラボイベントに伴うイベントマップは、同一内容・期間のためイベントに統合しました。",
+        "楽曲追加は「イベント開催にあわせて」と明記されているため、イベントの開始日を開始日として設定し、イベント終了日は流用していません。",
+        "チュウニズムクエストはコラボイベントと同時に発生し、イベント期間中の告知であるため、イベントと同じ期間として設定しました。"
+      ],
+      "review_reasons": [],
+      "error": null,
+      "validation_errors": [],
+      "attempts": 1,
+      "prompt_version": "41",
+      "status": "extracted",
+      "provider": "openai",
+      "model": "gpt-5.6-luna"
+    },
     {
       "source": {
         "game": "chunithm",
