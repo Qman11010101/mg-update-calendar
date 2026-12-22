@@ -4,7 +4,7 @@
   "provider": "openai",
   "model": "gpt-5.6-luna",
   "mode": "extraction",
-  "updated_at": "2026-12-22T10:01:53+00:00",
+  "updated_at": "2026-12-22T15:19:41+00:00",
   "articles": [
     {
       "source": {
@@ -2600,6 +2600,56 @@
       "attempts": 1,
       "prompt_version": "40",
       "status": "extracted",
+      "provider": "openai",
+      "model": "gpt-5.6-luna"
+    },
+    {
+      "source": {
+        "game": "maimai",
+        "url": "https://info-maimai.sega.jp/9844/",
+        "date": "2026-12-22",
+        "title": "12/25(金) 「niconico＆ボーカロイド™」に新曲追加！宴譜面の追加も！"
+      },
+      "content_hash": "05b83d083cce107d8f0c7e74e7519fd84c27a6aa5d3789f4f31db5661afc8468",
+      "entries": [
+        {
+          "title": "「niconico＆ボーカロイド™」楽曲追加",
+          "type": "song_add",
+          "subject": "niconico＆ボーカロイド™",
+          "label": "楽曲追加",
+          "official_name": null,
+          "service": "maimai",
+          "start_is_deadline": false,
+          "start": "2026-12-25",
+          "start_time": "10:00",
+          "end": null,
+          "end_time": null,
+          "open_ended": false,
+          "songs": [
+            {
+              "title": "What’s up? Pop!",
+              "artist": "Capchii"
+            }
+          ],
+          "date_text": "2026年12月25日(金)より、\n「niconico＆ボーカロイド™」に新曲\n「What’s up? Pop!」が追加されます！！",
+          "evidence": "2026年12月25日(金)より、\n「niconico＆ボーカロイド™」に新曲\n「What’s up? Pop!」が追加されます！！",
+          "confidence": 0.99,
+          "calendar_start": "2026-12-25",
+          "calendar_end": null
+        }
+      ],
+      "cancellations": [],
+      "notes": [
+        "楽曲追加時刻は「当日の午前10時頃」とあるため、2026-12-25 10:00とした。"
+      ],
+      "review_reasons": [
+        "「宴会場」に追加される宴譜面の対象曲名が画像内にしか記載されていないため、宴譜面追加エントリを作成できない。"
+      ],
+      "error": null,
+      "validation_errors": [],
+      "attempts": 1,
+      "prompt_version": "41",
+      "status": "needs_review",
       "provider": "openai",
       "model": "gpt-5.6-luna"
     },
