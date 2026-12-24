@@ -4001,30 +4001,6 @@
     },
     {
       "source": {
-        "game": "maimai",
-        "url": "https://info-maimai.sega.jp/9588/",
-        "date": "2026-09-24",
-        "title": "9/25(金)「Muse Dashちほー2」オープン！"
-      },
-      "content_hash": "97cf6b747e3db8d52bd43fb3d7a3dfd601d9b96bf6db31f59fb6733c9a4df7c6",
-      "entries": [],
-      "cancellations": [],
-      "notes": [
-        "「Muse Dashちほー2」の開始日は本文の2026年9月25日(金)よりを使用し、期間の終了日は本文の(9/25～12/3)から補完した。",
-        "2曲の新曲は「イベント開催にあわせて」追加されるため、所属先を「Muse Dashちほー2」とした。追加時刻は本文の「当日の午前10時頃」から10:00とした。",
-        "XODUSは「Muse Dashちほー2」を進めることでプレイできる楽曲として、ちほー追加とは別の楽曲追加エントリにした。"
-      ],
-      "review_reasons": [],
-      "error": null,
-      "validation_errors": [],
-      "attempts": 1,
-      "prompt_version": "40",
-      "status": "extracted",
-      "provider": "openai",
-      "model": "gpt-5.6-luna"
-    },
-    {
-      "source": {
         "game": "ongeki",
         "url": "https://info-ongeki.sega.jp/13522/",
         "date": "2026-12-22",
