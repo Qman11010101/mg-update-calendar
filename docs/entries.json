@@ -2714,26 +2714,6 @@
       "content_hash": "3959679b3616bddd9e3382de8fca7b88b2eac4690a6fec5f76841d97fead30d5",
       "entries": [
         {
-          "title": "「サークルフェスタ シーズン4」イベント",
-          "type": "event",
-          "subject": "サークルフェスタ シーズン4",
-          "label": "イベント",
-          "official_name": null,
-          "service": "maimai",
-          "start_is_deadline": false,
-          "start": "2026-12-10",
-          "start_time": "07:00",
-          "end": "2026-12-27",
-          "end_time": "23:59",
-          "open_ended": false,
-          "songs": [],
-          "date_text": "2026年12月10日(木) 7:00～12月27日(日) 23:59の期間で\n「サークルフェスタ シーズン4」が開幕！",
-          "evidence": "2026年12月10日(木) 7:00～12月27日(日) 23:59の期間で\n「サークルフェスタ シーズン4」が開幕！",
-          "confidence": 1,
-          "calendar_start": "2026-12-10",
-          "calendar_end": "2026-12-27"
-        },
-        {
           "title": "サークルフェスタ参加受付終了",
           "type": "service_change",
           "subject": null,
@@ -2776,31 +2756,6 @@
           "evidence": "フェスタ勝利報酬・楽曲追加\n（勝利チームに先行解禁！）\nTheatore Creatore\nToby Fox & かめりあ\n※フェスタ勝利報酬は、フェスタ終了後のアップデートで追加されます。",
           "confidence": 0.94,
           "calendar_start": null,
-          "calendar_end": null
-        },
-        {
-          "title": "「サークルフェスタ シーズン4」楽曲追加",
-          "type": "song_add",
-          "subject": "サークルフェスタ シーズン4",
-          "label": "楽曲追加",
-          "official_name": null,
-          "service": "maimai",
-          "start_is_deadline": false,
-          "start": "2026-12-10",
-          "start_time": "07:00",
-          "end": null,
-          "end_time": null,
-          "open_ended": false,
-          "songs": [
-            {
-              "title": "ガチ恋ラビリンス",
-              "artist": "森羅万象"
-            }
-          ],
-          "date_text": "2026年12月10日(木) 7:00～12月27日(日) 23:59の期間で\n「サークルフェスタ シーズン4」が開幕！",
-          "evidence": "フェスタポイント報酬・楽曲追加\n（20,000FPでゲット！）\nガチ恋ラビリンス\n森羅万象",
-          "confidence": 0.96,
-          "calendar_start": "2026-12-10",
           "calendar_end": null
         }
       ],
