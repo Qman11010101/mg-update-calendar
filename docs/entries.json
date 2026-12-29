@@ -5291,51 +5291,6 @@
     },
     {
       "source": {
-        "game": "ongeki",
-        "url": "https://info-ongeki.sega.jp/13125/",
-        "date": "2026-09-29",
-        "title": "10/1(木)「La prière」リバイバルイベント ＆ 10月度マンスリーミッション開催！"
-      },
-      "content_hash": "d5c37bdf3f1689f759c538007bb43539ca7ed00ef8e058259a1d9b80963a6eeb",
-      "entries": [],
-      "cancellations": [],
-      "notes": [
-        "年は記事公開日が2026-09-29であり、本文の日付の曜日（10/1(木)、12/9(水)、10/28(水)）とも整合するため2026年と判断しました。"
-      ],
-      "review_reasons": [],
-      "error": null,
-      "validation_errors": [],
-      "attempts": 1,
-      "prompt_version": "40",
-      "status": "extracted",
-      "provider": "openai",
-      "model": "gpt-5.6-luna"
-    },
-    {
-      "source": {
-        "game": "ongeki",
-        "url": "https://info-ongeki.sega.jp/13090/",
-        "date": "2026-09-29",
-        "title": "10/1(木)シルバージュエルイベント「Paradigm: Reboot」開催！"
-      },
-      "content_hash": "a3d9588660cf19d1d65b08914f3005d6982c93aa44ab3e692205d620e0204346",
-      "entries": [],
-      "cancellations": [],
-      "notes": [
-        "年の記載がない日付は、記事公開日が2026-09-29であり、記載された曜日（10/1(木)、12/9(水)、10/14(水)）とも整合するため2026年として補完しました。",
-        "楽曲追加は「イベントに合わせて」と明記されているため、シルバージュエルイベント「Paradigm: Reboot」と同じ開始日としました。イベント終了日は恒久的な楽曲追加には流用していません。"
-      ],
-      "review_reasons": [],
-      "error": null,
-      "validation_errors": [],
-      "attempts": 1,
-      "prompt_version": "40",
-      "status": "extracted",
-      "provider": "openai",
-      "model": "gpt-5.6-luna"
-    },
-    {
-      "source": {
         "game": "maimai",
         "url": "https://maimai.sega.jp/kop8th/",
         "date": "2026-10-09",
