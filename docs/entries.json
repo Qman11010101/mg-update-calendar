@@ -4,7 +4,7 @@
   "provider": "openai",
   "model": "gpt-5.6-luna",
   "mode": "extraction",
-  "updated_at": "2026-12-22T15:19:41+00:00",
+  "updated_at": "2026-12-31T15:47:24+00:00",
   "articles": [
     {
       "source": {
@@ -1018,26 +1018,6 @@
           "calendar_end": null
         },
         {
-          "title": "2026年11月の月間ログインボーナス",
-          "type": "login_bonus",
-          "subject": "2026年11月",
-          "label": "ログインボーナス",
-          "official_name": "2026年11月の月間ログインボーナス",
-          "service": "chunithm",
-          "start_is_deadline": false,
-          "start": "2026-11-01",
-          "start_time": null,
-          "end": "2026-12-31",
-          "end_time": null,
-          "open_ended": false,
-          "songs": [],
-          "date_text": "「2026年11月の月間ログインボーナス」: 2026年11月1日(日)~12月31日(木)",
-          "evidence": "「2026年11月の月間ログインボーナス」に関しては、「CHUNITHM\nMate\n」でログインした日数が引き継がれた状態で2026/12/31(木)まで利用できます。\n「2026年11月の月間ログインボーナス」: 2026年11月1日(日)~12月31日(木)",
-          "confidence": 0.99,
-          "calendar_start": "2026-11-01",
-          "calendar_end": "2026-12-31"
-        },
-        {
           "title": "2026年12月の月間ログインボーナス",
           "type": "login_bonus",
           "subject": "2026年12月",
@@ -1740,26 +1720,6 @@
           "confidence": 0.99,
           "calendar_start": "2026-11-25",
           "calendar_end": null
-        },
-        {
-          "title": "2026年11月のログインボーナス",
-          "type": "login_bonus",
-          "subject": "2026年11月",
-          "label": "ログインボーナス",
-          "official_name": "2026年11月のログインボーナス",
-          "service": "chunithm",
-          "start_is_deadline": false,
-          "start": "2026-11-01",
-          "start_time": null,
-          "end": "2026-12-31",
-          "end_time": null,
-          "open_ended": false,
-          "songs": [],
-          "date_text": "2026年11月のログインボーナスは、開催期間を2026/11/1(日)～12/31(木)に延長いたします。",
-          "evidence": "■ログインボーナス\n\n2026年11月のログインボーナスは、開催期間を2026/11/1(日)～12/31(木)に延長いたします。（12月以降のログインボーナスは、2027年1月以降の開催になります。）",
-          "confidence": 0.99,
-          "calendar_start": "2026-11-01",
-          "calendar_end": "2026-12-31"
         },
         {
           "title": "デイリーログインボーナス23日分加算",
@@ -3789,6 +3749,47 @@
       "validation_errors": [],
       "attempts": 1,
       "prompt_version": "40",
+      "status": "extracted",
+      "provider": "openai",
+      "model": "gpt-5.6-luna"
+    },
+    {
+      "source": {
+        "game": "ongeki",
+        "url": "https://info-ongeki.sega.jp/13890/",
+        "date": "2027-01-01",
+        "title": "1/1(金)「2027謹賀新年 福袋ガチャ」開催！"
+      },
+      "content_hash": "827eb4b60c97fdaea366d35603e2d82b6c9ea1ac236de83facf1a794a2bc148e",
+      "entries": [
+        {
+          "title": "2027謹賀新年 福袋ガチャ",
+          "type": "gacha",
+          "subject": "2027謹賀新年 福袋ガチャ",
+          "label": "ガチャ",
+          "official_name": "2027謹賀新年 福袋ガチャ",
+          "service": "ongeki",
+          "start_is_deadline": false,
+          "start": "2027-01-01",
+          "start_time": "07:00",
+          "end": "2027-01-21",
+          "end_time": "01:59",
+          "open_ended": false,
+          "songs": [],
+          "date_text": "2027/1/1(金)7:00～2027/1/21(木)1:59の期間で、",
+          "evidence": "「2027謹賀新年 福袋ガチャ」を開催します！",
+          "confidence": 1,
+          "calendar_start": "2027-01-01",
+          "calendar_end": "2027-01-20"
+        }
+      ],
+      "cancellations": [],
+      "notes": [],
+      "review_reasons": [],
+      "error": null,
+      "validation_errors": [],
+      "attempts": 1,
+      "prompt_version": "41",
       "status": "extracted",
       "provider": "openai",
       "model": "gpt-5.6-luna"
